@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nspire Datei-Manager – Dein Rechner. Auf dem Computer.</title>
+<title>Cal-Nspire – Dein Rechner. Auf dem Computer.</title>
 <meta name="description" content="Kostenlose Open-Source-App für macOS und Windows: Dateien des TI-Nspire CX II per USB verwalten und teilen, den Rechner live am Computer bedienen.">
 <meta name="theme-color" content="#121316">
 <link rel="canonical" href="https://cal-nspire.swiss-ki.com/">
 <meta property="og:url" content="https://cal-nspire.swiss-ki.com/">
-<meta property="og:title" content="Nspire Datei-Manager">
+<meta property="og:title" content="Cal-Nspire">
 <meta property="og:description" content="Dein Rechner. Auf dem Computer. Kostenlos und Open Source.">
 <meta property="og:image" content="https://cal-nspire.swiss-ki.com/assets/img/calc-hero.png">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Geist+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -22,9 +23,9 @@
 
 <!-- ============ Navigation ============ -->
 <header class="nav" id="top">
-  <a class="nav-logo" href="#top" aria-label="Nspire Datei-Manager – Start">
-    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="2" width="18" height="28" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="10" y="5.5" width="12" height="8" fill="currentColor"/><path d="M10.5 18h3M14.5 18h3M18.5 18h3M10.5 21.5h3M14.5 21.5h3M18.5 21.5h3M10.5 25h3M14.5 25h3M18.5 25h3" stroke="currentColor" stroke-width="2"/><rect x="2" y="9" width="3" height="14" fill="#e0242f"/><rect x="27" y="9" width="3" height="14" fill="#e0242f"/></svg>
-    <span class="wordmark">NSPIRE<b>DM</b></span>
+  <a class="nav-logo" href="#top" aria-label="Cal-Nspire – Start">
+    <img class="mark" src="assets/img/app-icon-small.svg" width="30" height="30" alt="">
+    <span class="wordmark">CAL-<b>NSPIRE</b></span>
   </a>
   <nav class="nav-links" aria-label="Hauptnavigation">
     <a href="#funktionen">Funktionen</a>
@@ -68,7 +69,7 @@
     <div class="hero-copy">
       <p class="eyebrow"><span class="dot"></span><span data-version>v1.7.0</span> · Kostenlos · Open Source</p>
       <h1>Dein Rechner.<br><span class="accent">Auf dem Computer.</span></h1>
-      <p class="lead">Der Nspire Datei-Manager verbindet deinen TI-Nspire CX&nbsp;II per USB mit Mac oder Windows.
+      <p class="lead">Cal-Nspire verbindet deinen TI-Nspire CX&nbsp;II per USB mit Mac oder Windows.
         Dateien ziehen, teilen, ansehen – und den Rechner live auf dem Bildschirm bedienen.</p>
 
       <div class="cta-row">
@@ -215,6 +216,7 @@
 <section class="section" id="download" data-section="download">
   <div class="wrap">
     <p class="kicker"><span>05</span> / Download</p>
+    <img class="dl-appicon" src="assets/img/app-icon-256.png" width="96" height="96" alt="App-Symbol von Cal-Nspire: Rechner auf blauem Raster">
     <div class="section-head">
       <h2>Herunterladen.<br><span class="accent">Einstecken.</span> Loslegen.</h2>
       <p>Aktuelle Version <b data-version>v1.7.0</b> vom <span data-release-date>11.12.2026</span>. Alle Dateien kommen direkt aus den <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
@@ -327,7 +329,9 @@
       <details><summary>Wo liegen meine Dateien?</summary><p>Auf deinem Computer (Standard: <code>Dokumente/TI-Nspire CX</code>) und auf deinem Rechner. Nur Dateien, die du in einen geteilten Ordner ziehst, werden auf einen Server hochgeladen. Sie sind für alle mit dem Code sichtbar und werden nach 30 Tagen gelöscht.</p></details>
       <details><summary>Warum warnt macOS oder Windows beim ersten Start?</summary><p>Die App ist nicht bei Apple bzw. Microsoft kostenpflichtig signiert. Der Code ist offen auf GitHub, die Installer baut GitHub Actions automatisch aus diesem Code. Die Schritte zum Öffnen stehen oben im Download-Bereich.</p></details>
       <details><summary>Kann ich auf dem Rechner etwas kaputt machen?</summary><p>Der Rechner hat keinen Papierkorb: Löschen auf dem Rechner ist endgültig. Sonst gilt: Kabel ziehen ist jederzeit erlaubt, eine laufende Übertragung bricht sauber ab.</p></details>
-      <details><summary>Ist das eine offizielle App von Texas Instruments?</summary><p>Nein. Der Nspire Datei-Manager ist ein unabhängiges Schülerprojekt und steht in keiner Verbindung zu Texas Instruments.</p></details>
+      <details><summary>Ist das eine offizielle App von Texas Instruments?</summary><p>Nein. Cal-Nspire ist ein unabhängiges Schülerprojekt und steht in keiner Verbindung zu Texas Instruments.</p></details>
+      <details><summary>Hiess die App früher anders?</summary><p>Ja. Bis Version 1.7 hiess sie „Nspire Datei-Manager“. Wer sie schon installiert hat, bekommt das Update auf Cal-Nspire automatisch. Einstellungen, geteilte Ordner und gemerkte Formeln bleiben erhalten.</p></details>
+      <details><summary>Wie stelle ich automatische Updates ab?</summary><p>Ab Version 1.8 über das Zahnrad oben rechts in der App (⌘, bzw. Strg+,) → <b>Updates</b>. Dort siehst du auch die installierte Version und kannst von Hand nach Updates suchen.</p></details>
     </div>
   </div>
 </section>
@@ -349,7 +353,7 @@
 <footer class="footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <span class="wordmark">NSPIRE<b>DM</b></span>
+      <span class="wordmark">CAL-<b>NSPIRE</b></span>
       <p>Dateien verwalten, teilen und den TI-Nspire CX II live am Computer bedienen. Kostenlos und Open Source.</p>
     </div>
     <div><p class="mono faint">Produkt</p><a href="#funktionen">Funktionen</a><a href="#rechner">Rechner steuern</a><a href="#download">Download</a><a href="#changelog">Änderungen</a></div>

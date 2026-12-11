@@ -63,7 +63,9 @@ h4{font-size:17px;letter-spacing:-.01em;line-height:1.2}
 .nav-logo{display:flex;align-items:center;gap:10px;height:100%;padding:0 20px;text-decoration:none;border-right:1px solid var(--line)}
 .mark{width:26px;height:26px}
 .wordmark{font:800 15px/1 var(--display);letter-spacing:.06em}
-.wordmark b{color:var(--accent);font-weight:800;margin-left:2px}
+.nav-logo .mark{width:30px;height:30px;display:block}
+.dl-appicon{display:block;width:96px;height:96px;margin:18px 0 -6px}
+.wordmark b{color:var(--accent);font-weight:800}
 .nav-links{display:flex;height:100%}
 .nav-links a{display:flex;align-items:center;padding:0 16px;font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;
   color:var(--muted);text-decoration:none;transition:color .15s}

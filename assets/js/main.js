@@ -52,7 +52,9 @@ function applyRelease(rel) {
   if (d) $$('[data-release-date]').forEach(el => (el.textContent = d.toLocaleDateString('de-CH')));
   const found = {};
   for (const [key, p] of Object.entries(PLATFORMS)) {
-    const asset = (rel.assets || []).find(a => p.re.test(a.name));
+    // Ab 1.8 liegen die Installer unter „Cal-Nspire-…“ und (für alte Apps) unter „Nspire-Datei-Manager-…“
+    const list = (rel.assets || []).filter(a => p.re.test(a.name));
+    const asset = list.find(a => a.name.startsWith('Cal-Nspire-')) || list[0];
     const card = $(`.dl-card[data-platform="${key}"]`);
     if (!asset || !card) continue;
     found[key] = asset;

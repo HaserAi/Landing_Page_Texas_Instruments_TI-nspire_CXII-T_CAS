@@ -3,6 +3,8 @@
 Stand 11.12.2026 · betrifft die App (Repo `HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS`, aktuell 1.7.0) und diese Landing Page.
 Konzeptskizzen: [`konzepte.html`](konzepte.html).
 
+**Entschieden (11.12.2026):** Name **Cal-Nspire**, Logo-Richtung **A** (Blueprint-Rechner). Umgesetzt im App-Repo auf dem Branch `cal-nspire` (Version 1.8.0, noch nicht veröffentlicht).
+
 ---
 
 ## 1. Name
