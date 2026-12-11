@@ -57,8 +57,7 @@ Sprache: Deutsch (Schweiz/Deutschland). Englisch später als zweite Sprache.
 - Barrierefreiheit: echte Überschriften, `prefers-reduced-motion`, Kontrast AA, Tastatur-Fokus sichtbar.
 
 ## Offene Punkte / nächste Drafts
-- [ ] Hosting: Das Repo ist **privat** – GitHub Pages braucht dafür GitHub Pro, sonst Repo öffentlich machen
-      oder Netlify/Cloudflare Pages verbinden. Eigene Domain?
+- [x] Hosting: Repo öffentlich, GitHub Pages aus `main` → https://haserai.github.io/Landing_Page_Texas_Instruments_TI-nspire_CXII-T_CAS/ (eigene Domain: offen)
 - [ ] Kurzes Video/GIF von „Rechner steuern“ (die App kann selbst MP4 aufnehmen)
 - [ ] Echter Rechnerbildschirm statt Demo-Raster im Screenshot (Screenshot vom echten Gerät über „Bild speichern“)
 - [ ] Englische Version (`/en/`)
