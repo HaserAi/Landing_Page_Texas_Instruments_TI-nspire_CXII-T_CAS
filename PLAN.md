@@ -57,7 +57,7 @@ Sprache: Deutsch (Schweiz/Deutschland). Englisch später als zweite Sprache.
 - Barrierefreiheit: echte Überschriften, `prefers-reduced-motion`, Kontrast AA, Tastatur-Fokus sichtbar.
 
 ## Offene Punkte / nächste Drafts
-- [ ] Hosting: Vercel (wie swiss-ki.com) unter https://cal-nspire.swiss-ki.com, DNS bei Cloudflare (CNAME `cal-nspire` → Vercel). GitHub Pages ist abgeschaltet, das Repo dient nur noch als Quellcode.
+- [x] Hosting: Vercel (wie swiss-ki.com) unter https://cal-nspire.swiss-ki.com (live seit 11.12.2026), DNS bei Cloudflare (CNAME `cal-nspire` → Vercel). GitHub Pages ist abgeschaltet, das Repo dient nur noch als Quellcode.
 - [ ] Kurzes Video/GIF von „Rechner steuern“ (die App kann selbst MP4 aufnehmen)
 - [ ] Echter Rechnerbildschirm statt Demo-Raster im Screenshot (Screenshot vom echten Gerät über „Bild speichern“)
 - [ ] Englische Version (`/en/`)
