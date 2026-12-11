@@ -1,6 +1,10 @@
 # Plan: Website v2 – Impressum, Datenschutz, neuer Aufbau, saubere Bilder, KI
 
-Stand 11.12.2026 · App aktuell **Cal-Nspire 1.9.0** (mit KI-Leiste) · Website https://cal-nspire.swiss-ki.com
+Stand 11.12.2026 · App aktuell **Cal-Nspire 1.10.0** (mit KI-Leiste) · Website https://cal-nspire.swiss-ki.com
+
+**Umgesetzt und live am 11.12.2026.** Entscheidungen: Impressum mit Name, Ort und E-Mail; Supabase-Region Frankfurt (EU);
+Hero komplett als Vektor-Illustration; dezente Animationen (aus bei „Bewegung reduzieren“). Illustrationen sind im Code
+gezeichnet (`tools/illustrations.js`) und lassen sich in Affinity/Illustrator öffnen.
 
 ---
 
