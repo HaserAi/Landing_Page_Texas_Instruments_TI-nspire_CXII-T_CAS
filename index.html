@@ -1,37 +1,41 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de-CH">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cal-Nspire – Dein Rechner. Auf dem Computer.</title>
-<meta name="description" content="Kostenlose Open-Source-App für macOS und Windows: Dateien des TI-Nspire CX II per USB verwalten und teilen, den Rechner live am Computer bedienen.">
+<meta name="description" content="Kostenlose Open-Source-App für macOS und Windows: Dateien des TI-Nspire CX II per USB übertragen und teilen, den Rechner live am Computer bedienen und mit deiner eigenen KI fertige Dokumente für den Rechner erstellen.">
 <meta name="theme-color" content="#121316">
 <link rel="canonical" href="https://cal-nspire.swiss-ki.com/">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://cal-nspire.swiss-ki.com/">
-<meta property="og:title" content="Cal-Nspire">
-<meta property="og:description" content="Dein Rechner. Auf dem Computer. Kostenlos und Open Source.">
-<meta property="og:image" content="https://cal-nspire.swiss-ki.com/assets/img/calc-hero.png">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Geist+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<meta property="og:title" content="Cal-Nspire – Dein Rechner. Auf dem Computer.">
+<meta property="og:description" content="Dateien übertragen, mit der Klasse teilen, den Rechner live bedienen und mit deiner KI Dokumente erstellen. Kostenlos und Open Source.">
+<meta property="og:image" content="https://cal-nspire.swiss-ki.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt</a>
 
 <!-- ============ Navigation ============ -->
 <header class="nav" id="top">
-  <a class="nav-logo" href="#top" aria-label="Cal-Nspire – Start">
-    <img class="mark" src="assets/img/app-icon-small.svg" width="30" height="30" alt="">
+  <a class="nav-logo" href="/" aria-label="Cal-Nspire – Start">
+    <img class="mark" src="/assets/img/app-icon-small.svg" width="30" height="30" alt="">
     <span class="wordmark">CAL-<b>NSPIRE</b></span>
   </a>
   <nav class="nav-links" aria-label="Hauptnavigation">
     <a href="#funktionen">Funktionen</a>
-    <a href="#rechner">Rechner steuern</a>
+    <a href="#ki">KI</a>
+    <a href="#steuern">Rechner steuern</a>
     <a href="#download">Download</a>
-    <a href="#changelog">Änderungen</a>
     <a href="#faq">FAQ</a>
   </nav>
   <div class="nav-right">
@@ -43,20 +47,18 @@
     <button class="nav-burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
   </div>
   <div class="mobile-menu" id="mobile-menu" hidden>
-    <a href="#funktionen">Funktionen</a><a href="#rechner">Rechner steuern</a><a href="#download">Download</a><a href="#changelog">Änderungen</a><a href="#faq">FAQ</a>
+    <a href="#funktionen">Funktionen</a><a href="#ki">KI</a><a href="#steuern">Rechner steuern</a><a href="#download">Download</a><a href="#faq">FAQ</a>
     <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
 </header>
 
-<!-- Scrollspy rechts (wie Artcraft) -->
 <aside class="spy" aria-hidden="true">
   <a href="#top" data-spy="top">Start</a>
   <a href="#funktionen" data-spy="funktionen">Funktionen</a>
-  <a href="#rechner" data-spy="rechner">Rechner</a>
-  <a href="#alles" data-spy="alles">Alles drin</a>
-  <a href="#prinzipien" data-spy="prinzipien">Prinzipien</a>
+  <a href="#ki" data-spy="ki">KI</a>
+  <a href="#steuern" data-spy="steuern">Steuern</a>
+  <a href="#loslegen" data-spy="loslegen">Loslegen</a>
   <a href="#download" data-spy="download">Download</a>
-  <a href="#changelog" data-spy="changelog">Änderungen</a>
   <a href="#faq" data-spy="faq">FAQ</a>
 </aside>
 
@@ -67,159 +69,180 @@
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span><span data-version>v1.8.0</span> · Kostenlos · Open Source</p>
-      <h1>Dein Rechner.<br><span class="accent">Auf dem Computer.</span></h1>
-      <p class="lead">Cal-Nspire verbindet deinen TI-Nspire CX&nbsp;II per USB mit Mac oder Windows.
-        Dateien ziehen, teilen, ansehen – und den Rechner live auf dem Bildschirm bedienen.</p>
+      <a class="eyebrow intro" href="#ki"><span class="new">Neu</span> Deine KI erstellt Dokumente für den Rechner <span class="arr">→</span></a>
+      <h1 class="intro">Dein Rechner.<br><span class="accent">Auf dem Computer.</span></h1>
+      <p class="lead intro">Cal-Nspire verbindet deinen TI-Nspire CX&nbsp;II per USB mit Mac oder Windows.
+        Dateien übertragen, mit der Klasse teilen, den Rechner live bedienen – und mit deiner eigenen KI fertige Dokumente für den Rechner erstellen.</p>
 
-      <div class="cta-row">
+      <div class="cta-row intro">
         <a class="btn btn-primary" id="hero-download" href="#download" data-dl="auto">
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           <span data-dl-label>Herunterladen</span>
         </a>
-        <a class="btn btn-ghost" href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          Quellcode ansehen
-        </a>
+        <a class="btn btn-ghost" href="#funktionen">So funktioniert’s <span class="arr">↓</span></a>
       </div>
-      <p class="dl-meta" data-dl-meta>macOS · Windows · ca. 120 MB</p>
-      <p class="dl-alt"><a href="#download">Alle Downloads (andere Systeme)</a></p>
-
-      <ul class="trust">
-        <li>Open Source auf GitHub</li><li>macOS</li><li>Windows</li><li>Kein Konto</li><li>Kein Abo</li>
-      </ul>
+      <p class="dl-meta intro"><span data-version>v1.10.0</span> · <span data-dl-meta>macOS · Windows · ca. 120 MB</span></p>
+      <p class="dl-alt intro"><a href="#download">Alle Downloads (andere Systeme)</a></p>
     </div>
 
-    <div class="hero-visual">
-      <div class="glow" aria-hidden="true"></div>
-      <img src="assets/img/calc-hero.png" width="1100" height="1414" alt="3D-Darstellung eines Grafikrechners im Stil des TI-Nspire CX II-T CAS mit einer Parabel und einer Geraden auf dem Bildschirm">
-      <div class="chip chip-a"><span class="k">USB</span> verbunden · OS 6.3</div>
-      <div class="chip chip-b"><span class="k">LIVE</span> 1280 × 960</div>
-      <div class="chip chip-c"><span class="k">⌘↩</span> Formel senden</div>
+    <div class="hero-visual intro">
+      <img src="/assets/img/illu/hero.svg" width="1000" height="820" fetchpriority="high"
+        alt="Illustration: Ein Laptop mit der App Cal-Nspire, per USB-Kabel mit einem TI-Nspire-Rechner verbunden. Kleine Karten zeigen „USB verbunden“, „KI: Notes erstellt“ und einen Code zum Teilen.">
     </div>
   </div>
 
-  <div class="wrap compat">
-    <span class="mono">Funktioniert mit</span>
-    <span>TI-Nspire CX II-T CAS</span><span>CX II-T</span><span>CX II CAS</span><span>CX II</span>
+  <div class="wrap trustbar">
+    <ul>
+      <li>Kostenlos &amp; Open Source</li>
+      <li>macOS &amp; Windows</li>
+      <li>Kein Konto, kein Abo</li>
+      <li>Keine Cookies, kein Tracking</li>
+      <li>Deine Dateien bleiben bei dir</li>
+    </ul>
+    <p class="compat"><span class="mono">Für</span> TI-Nspire CX II-T CAS · CX II-T · CX II CAS · CX II</p>
   </div>
 </section>
 
 <!-- ============ 01 Funktionen ============ -->
 <section class="section" id="funktionen" data-section="funktionen">
   <div class="wrap">
-    <p class="kicker"><span>01</span> / Funktionen</p>
+    <p class="kicker"><span>01</span> / Was du damit machst</p>
     <div class="section-head">
-      <h2>Drei Werkzeuge.<br>Ein <span class="accent">Kabel.</span></h2>
+      <h2>Vier Dinge.<br>Ein <span class="accent">Kabel.</span></h2>
       <p>Alles, wofür du bisher die TI-Software, einen USB-Stick und viel Geduld gebraucht hast – in einer App, die sich anfühlt wie Finder oder Explorer.</p>
     </div>
 
-    <div class="cards3">
-      <article class="card">
-        <div class="card-top"><span class="num">01</span><span class="pill">Seit 1.0</span></div>
-        <div class="card-shot"><img src="assets/img/app-files-dark.png" alt="Dateiansicht der App mit Ordnern auf dem Computer und auf dem Rechner" loading="lazy"></div>
-        <h3>Dateien <span class="accent">verwalten</span></h3>
-        <p>Ordnerbaum mit Computer und Rechner nebeneinander. Ziehen, kopieren, umbenennen, löschen – direkt auf dem Gerät, ohne TI-Software.</p>
-        <ul class="tags"><li>.tns</li><li>Drag &amp; Drop</li><li>Suche</li></ul>
+    <div class="features">
+      <article class="feature">
+        <div class="illu"><img src="/assets/img/illu/dateien.svg" width="800" height="600" loading="lazy" alt="Illustration: Dokumente fliegen zwischen einem Ordner und dem Rechner hin und her"></div>
+        <div class="feature-top"><span class="num">01</span></div>
+        <h3>Dateien <span class="accent">übertragen</span></h3>
+        <p>Computer und Rechner nebeneinander. Ziehen, kopieren, umbenennen – und .tns-Dateien ansehen und bearbeiten, ganz ohne TI-Software.</p>
+        <ul class="tags"><li>Drag &amp; Drop</li><li>Vorschau</li><li>Bearbeiten</li></ul>
       </article>
 
-      <article class="card">
-        <div class="card-top"><span class="num">02</span><span class="pill pill-accent">Neu in 1.7</span></div>
-        <div class="card-shot card-shot-calc"><img src="assets/img/app-control-dark.png" alt="Ansicht „Rechner steuern“: digitaler Rechner mit Tastenfeld" loading="lazy"></div>
-        <h3>Rechner <span class="accent">digital</span></h3>
-        <p>Der Bildschirm deines Rechners live am Computer, mit Tastenfeld, Maus und Tastatur. Als schwebendes Fenster, das du überall hinlegen kannst.</p>
-        <ul class="tags"><li>Live</li><li>Tastenfeld</li><li>MP4</li></ul>
+      <article class="feature">
+        <div class="illu"><img src="/assets/img/illu/live.svg" width="800" height="600" loading="lazy" alt="Illustration: Der Rechner-Bildschirm gross am Computer, mit Formel-Eingabe und Mauszeiger"></div>
+        <div class="feature-top"><span class="num">02</span></div>
+        <h3>Rechner <span class="accent">live bedienen</span></h3>
+        <p>Der Bildschirm deines Rechners am Computer – mit Tastenfeld, Maus und Tastatur. Formeln eintippen und senden, Erklärvideos aufnehmen.</p>
+        <ul class="tags"><li>Live</li><li>Formeln</li><li>Video</li></ul>
       </article>
 
-      <article class="card">
-        <div class="card-top"><span class="num">03</span><span class="pill pill-accent">Neu in 1.7</span></div>
-        <div class="card-shot share-mock" aria-hidden="true">
-          <div class="share-code"><span class="mono">Code</span><b>K7F · 29Q</b></div>
-          <ul class="share-files">
-            <li><i></i>Quadratische_Funktionen.tns<span>12 KB</span></li>
-            <li><i></i>Vektoren_Zusammenfassung.tns<span>8 KB</span></li>
-            <li><i></i>Data_Analysis_Vorlage.tns<span>21 KB</span></li>
-            <li class="new"><i></i>Formelsammlung.tns<span>neu</span></li>
-          </ul>
-        </div>
-        <h3>Dateien <span class="accent">teilen</span></h3>
-        <p>Ordner anlegen, Code an die Klasse schicken, fertig. Alle mit demselben Code sehen die Dateien und ziehen sie direkt auf ihren Rechner.</p>
-        <ul class="tags"><li>Code</li><li>Klasse</li><li>30 Tage</li></ul>
+      <article class="feature">
+        <div class="illu"><img src="/assets/img/illu/teilen.svg" width="800" height="600" loading="lazy" alt="Illustration: Ein geteilter Ordner mit Code, drei Rechner aus der Klasse holen sich die Dateien"></div>
+        <div class="feature-top"><span class="num">03</span></div>
+        <h3>Mit der Klasse <span class="accent">teilen</span></h3>
+        <p>Ordner anlegen, Code weitergeben, fertig. Alle mit dem Code ziehen die Dateien direkt auf ihren Rechner – ohne Konto.</p>
+        <ul class="tags"><li>Code</li><li>Ohne Konto</li><li>30 Tage</li></ul>
+      </article>
+
+      <article class="feature feature-ki">
+        <div class="illu"><img src="/assets/img/illu/ki.svg" width="800" height="600" loading="lazy" alt="Illustration: Aus einem Auftrag an die KI entsteht ein Notes-Dokument, das auf dem Rechner landet"></div>
+        <div class="feature-top"><span class="num">04</span><span class="pill pill-accent">Neu</span></div>
+        <h3>Mit deiner KI <span class="accent">erstellen</span></h3>
+        <p>PDF oder Arbeitsblatt hineinziehen und sagen, was du brauchst. Claude, ChatGPT oder Gemini liefern Notes, Python- oder TI-Basic-Dateien, die direkt auf den Rechner gehen.</p>
+        <a class="more" href="#ki">So funktioniert die KI-Leiste <span class="arr">→</span></a>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============ 02 Rechner steuern ============ -->
-<section class="section section-alt" id="rechner" data-section="rechner">
+<!-- ============ 02 KI ============ -->
+<section class="section section-ki" id="ki" data-section="ki">
+  <div class="ki-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kicker"><span>02</span> / KI-Leiste</p>
+    <div class="section-head">
+      <h2>Deine KI.<br><span class="accent">Dein Rechner.</span></h2>
+      <p>Verbinde Claude, ChatGPT oder Gemini mit deinem eigenen Schlüssel. Die KI liest dein Material und liefert keine Textwand, sondern eine fertige Datei für den TI-Nspire – gespeichert mit einem Klick.</p>
+    </div>
+
+    <figure class="ki-stage">
+      <img src="/assets/img/illu/ki-app.svg" width="1100" height="760" loading="lazy"
+        alt="Illustration der KI-Leiste in Cal-Nspire: Anbieter-Wahl Claude, ChatGPT, Gemini; die Nachricht „Fasse Kapitel 3 als Notes zusammen“ mit angehängtem PDF; die Antwort enthält das Dokument Vektoren.tns mit 4 Notes-Seiten und den Knöpfen „Speichern“ und „Auf den Rechner“.">
+    </figure>
+
+    <ol class="flow">
+      <li><span class="flow-n">1</span><h3>Material hineinziehen</h3><p>PDF, Fotos von Arbeitsblättern, Word oder .tns – aus der Dateiliste oder dem Finder/Explorer.</p></li>
+      <li><span class="flow-n">2</span><h3>Sagen, was du brauchst</h3><p>In eigenen Worten oder mit einer Schnellaktion. Du wählst den Anbieter und das Modell.</p></li>
+      <li><span class="flow-n">3</span><h3>Fertige Datei</h3><p>Die Antwort erscheint live, Wort für Wort. Heraus kommen Notes-Seiten, Python-Programme oder TI-Basic – passend für den Rechner.</p></li>
+      <li><span class="flow-n">4</span><h3>Auf den Rechner</h3><p>„In KI-Ergebnisse speichern“ legt die Datei im Arbeitsordner ab, „Auf den Rechner“ überträgt sie sofort per USB.</p></li>
+    </ol>
+
+    <div class="ki-demo">
+      <div class="prompt" aria-hidden="true">
+        <div class="prompt-head"><span class="mono">Du</span><span class="seg"><b>Claude</b><i>ChatGPT</i><i>Gemini</i></span></div>
+        <p class="prompt-text"><span data-type>Fasse Kapitel 3 als Notes zusammen.</span><span class="caret"></span></p>
+        <div class="prompt-attach"><span>📎 Kapitel3.pdf</span><span>📷 Arbeitsblatt.jpg</span></div>
+      </div>
+      <div class="ki-actions">
+        <p class="mono faint">Schnellaktionen</p>
+        <ul>
+          <li>Zusammenfassung als Notes</li>
+          <li>Formelsammlung</li>
+          <li>Übungsaufgaben mit Lösungen</li>
+          <li>Python-Programm</li>
+          <li>TI-Basic-Programm</li>
+          <li>Dokument erklären</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="facts">
+      <div class="fact"><h3>Dein eigener Schlüssel</h3><p>Kein Abo bei uns. Du zahlst direkt beim Anbieter nach Verbrauch – ein Dokument kostet meist nur wenige Rappen. Gemini hat ein kostenloses Kontingent. Die Anleitung steht in der App.</p></div>
+      <div class="fact"><h3>Sicher gespeichert</h3><p>Der Schlüssel liegt verschlüsselt im Schlüsselbund (Mac) bzw. im Windows-Datenschutz und geht nur an den Anbieter, den du gewählt hast.</p></div>
+      <div class="fact"><h3>Gespräche bleiben bei dir</h3><p>Der Verlauf liegt auf deinem Computer und lässt sich jederzeit löschen. Über unseren Server läuft nichts.</p></div>
+      <div class="fact"><h3>Gemacht für den CX II</h3><p>Die KI kennt die Grenzen des Rechners: kurze Notes-Seiten für 320 × 240 Pixel, Python nur mit den Modulen des CX II.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 Rechner steuern ============ -->
+<section class="section section-alt" id="steuern" data-section="steuern">
   <div class="wrap split">
     <div class="split-visual">
-      <figure class="frame">
-        <figcaption><span class="mono">Rechner steuern</span><span class="mono faint">⌘T · Strg+T</span></figcaption>
-        <img src="assets/img/app-control-dark.png" alt="Digitaler Rechner in der App: Gehäuse mit Bildschirm und vollständigem Tastenfeld" loading="lazy">
-      </figure>
+      <img src="/assets/img/illu/steuern.svg" width="1000" height="760" loading="lazy" alt="Illustration: Der Rechner als schwebendes Fenster am Computer, daneben die Karte „Formel schreiben“ und eine laufende Videoaufnahme">
     </div>
     <div class="split-copy">
-      <p class="kicker"><span>02</span> / Rechner steuern</p>
-      <h2>Der Rechner,<br><span class="accent">in groß.</span></h2>
+      <p class="kicker"><span>03</span> / Rechner steuern</p>
+      <h2>Der Rechner,<br><span class="accent">in gross.</span></h2>
       <p class="lead-sm">Für den Unterricht am Beamer, für Erklärvideos oder einfach, weil Tippen auf der Tastatur schneller geht.</p>
       <ol class="numlist">
-        <li><span>01</span><div><h4>Live-Bildschirm</h4><p>Geglättet vergrößert, Bild kopieren oder speichern in 1280 × 960.</p></div></li>
-        <li><span>02</span><div><h4>Tastenfeld wie am Gerät</h4><p>Mit den roten ctrl-Funktionen, trig, π, Vorlagen. ctrl und shift der Computertastatur wirken mit.</p></div></li>
-        <li><span>03</span><div><h4>Formeln schreiben</h4><p><code>x=(-b+√(b^2-4ac))/(2a)</code> eintippen, mit ⌘↩ an den Rechner senden. Häufige Formeln merken.</p></div></li>
-        <li><span>04</span><div><h4>Aufnehmen</h4><p>Bildschirmvideo als MP4 – ideal für Anleitungen und Lernvideos.</p></div></li>
-        <li><span>05</span><div><h4>Maus &amp; Trackpad</h4><p>Menüpunkte anklicken, ziehen und scrollen wie mit den Pfeiltasten, Rechtsklick für das Kontextmenü.</p></div></li>
+        <li><span>01</span><div><h4>Live-Bildschirm</h4><p>Gestochen scharf vergrössert. Foto kopieren oder speichern in 1280 × 960.</p></div></li>
+        <li><span>02</span><div><h4>Tastenfeld wie am Gerät</h4><p>Mit ctrl-Funktionen, trig, π und Vorlagen. Die Tastatur des Computers wirkt mit.</p></div></li>
+        <li><span>03</span><div><h4>Formeln schreiben</h4><p><code>x=(-b+√(b^2-4ac))/(2a)</code> eintippen und mit ⌘↩ an den Rechner senden. Häufige Formeln merken.</p></div></li>
+        <li><span>04</span><div><h4>Video aufnehmen</h4><p>Bildschirmvideo als MP4 – ideal für Anleitungen und Lernvideos.</p></div></li>
+        <li><span>05</span><div><h4>Maus &amp; Trackpad</h4><p>Menüpunkte anklicken, ziehen und scrollen, Rechtsklick für das Kontextmenü.</p></div></li>
       </ol>
     </div>
   </div>
 </section>
 
-<!-- ============ 03 Alles drin ============ -->
-<section class="section" id="alles" data-section="alles">
+<!-- ============ 04 Loslegen ============ -->
+<section class="section" id="loslegen" data-section="loslegen">
   <div class="wrap">
-    <p class="kicker"><span>03</span> / Alles drin</p>
+    <p class="kicker"><span>04</span> / Startklar</p>
     <div class="section-head">
-      <h2>Mehr als ein<br><span class="accent">Datei-Manager.</span></h2>
-      <p>Seit Version 1.0 jede Woche ein Stück besser. Ein Auszug aus dem, was heute schon geht.</p>
+      <h2>In drei Schritten<br><span class="accent">startklar.</span></h2>
+      <p>Kein Treiber, kein Konto, kein Abo. Rechner einstecken – er erscheint nach einer Sekunde in der Seitenleiste.</p>
     </div>
-    <div class="grid6">
-      <article class="cell"><span class="num">01</span><h3>Dokumentansicht</h3><p>Seiten eines .tns als Vorschaubilder: Notes, Graphs, Calculator, Lists &amp; Spreadsheet, Python, TI-Basic.</p><ul class="tags"><li>1.5</li></ul></article>
-      <article class="cell"><span class="num">02</span><h3>Bearbeiten</h3><p>Notes formatieren, Python-Code und Programme ändern, Seiten einfügen und sortieren – mit ⌘Z und ⌘S.</p><ul class="tags"><li>1.6</li></ul></article>
-      <article class="cell"><span class="num">03</span><h3>Automatische Updates</h3><p>Neue Versionen werden geladen, per SHA-256 geprüft und beim Beenden installiert.</p><ul class="tags"><li>1.7</li></ul></article>
-      <article class="cell"><span class="num">04</span><h3>An- und abstecken</h3><p>Jederzeit. Der Rechner wird nur während einer Übertragung belegt, nichts bleibt hängen.</p><ul class="tags"><li>USB</li></ul></article>
-      <article class="cell"><span class="num">05</span><h3>Hell und Dunkel</h3><p>Passt sich dem System an: auf dem Mac mit Glasflächen und Menüleiste, unter Windows mit eigenem Menü.</p><ul class="tags"><li>macOS</li><li>Windows</li></ul></article>
-      <article class="cell"><span class="num">06</span><h3>Schnell</h3><p>1000 Dateien öffnen in 66 ms. .tns-Dateien werden im Hintergrund gelesen, die Oberfläche bleibt flüssig.</p><ul class="tags"><li>66 ms</li></ul></article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 04 Prinzipien ============ -->
-<section class="section section-alt" id="prinzipien" data-section="prinzipien">
-  <div class="wrap">
-    <p class="kicker"><span>04</span> / Prinzipien</p>
-    <div class="section-head">
-      <h2>Gebaut für<br>die <span class="accent">Schule.</span></h2>
-      <p>Von Schülern für Schüler. Darum gelten ein paar feste Regeln.</p>
-    </div>
-    <ol class="principles">
-      <li><span class="num">01</span><h3>Kostenlos</h3><p>Ohne Abo, ohne Testphase, ohne Werbung. Für immer.</p></li>
-      <li><span class="num">02</span><h3>Open Source</h3><p>Jede Zeile auf GitHub unter GPL-3.0. Lesen, prüfen, verbessern.</p></li>
-      <li><span class="num">03</span><h3>Deine Dateien bleiben bei dir</h3><p>Computer und Rechner sprechen direkt per USB. Nur „Geteilt“ nutzt einen Server – und nur, wenn du es willst.</p></li>
-      <li><span class="num">04</span><h3>Kein Konto</h3><p>Installieren, Rechner einstecken, loslegen.</p></li>
-      <li><span class="num">05</span><h3>Nichts geht kaputt</h3><p>Die App lässt den Rechner in Ruhe, wenn die TI-Software offen ist, und bricht sauber ab, wenn du das Kabel ziehst.</p></li>
-      <li><span class="num">06</span><h3>Gemacht für den CX II</h3><p>USB-Protokoll basiert auf libnspire, getestet mit dem TI-Nspire CX II-T CAS.</p></li>
+    <ol class="steps3">
+      <li><img src="/assets/img/illu/schritt-1.svg" width="300" height="300" loading="lazy" alt=""><span class="num">Schritt 1</span><h3>Laden</h3><p>Die App für Mac oder Windows herunterladen. Kostenlos, ohne Anmeldung.</p></li>
+      <li><img src="/assets/img/illu/schritt-2.svg" width="300" height="300" loading="lazy" alt=""><span class="num">Schritt 2</span><h3>Einstecken</h3><p>Den Rechner per USB anschliessen und einschalten. Ein Treiber ist nicht nötig.</p></li>
+      <li><img src="/assets/img/illu/schritt-3.svg" width="300" height="300" loading="lazy" alt=""><span class="num">Schritt 3</span><h3>Loslegen</h3><p>Dateien ziehen, den Rechner steuern oder die KI fragen. Updates kommen automatisch.</p></li>
     </ol>
   </div>
 </section>
 
 <!-- ============ 05 Download ============ -->
-<section class="section" id="download" data-section="download">
+<section class="section section-alt" id="download" data-section="download">
   <div class="wrap">
     <p class="kicker"><span>05</span> / Download</p>
-    <img class="dl-appicon" src="assets/img/app-icon-256.png" width="96" height="96" alt="App-Symbol von Cal-Nspire: Rechner auf blauem Raster">
+    <img class="dl-appicon" src="/assets/img/app-icon-256.png" width="96" height="96" alt="App-Symbol von Cal-Nspire: Rechner auf blauem Raster">
     <div class="section-head">
       <h2>Herunterladen.<br><span class="accent">Einstecken.</span> Loslegen.</h2>
-      <p>Aktuelle Version <b data-version>v1.8.0</b> vom <span data-release-date>11.12.2026</span>. Alle Dateien kommen direkt aus den <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
+      <p>Aktuelle Version <b data-version>v1.10.0</b> vom <span data-release-date>11.12.2026</span>. Alle Dateien kommen direkt aus den <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
     </div>
 
     <div class="dl-grid">
@@ -229,9 +252,9 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.59 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.21z"/></svg>
           <div><h3>macOS</h3><p class="mono">Apple-Chip · M1–M4</p></div>
         </div>
-        <p class="file mono" data-file>Cal-Nspire-1.8.0-mac-arm64.dmg</p>
-        <p class="size mono"><span data-size>117 MB</span> · DMG</p>
-        <a class="btn btn-primary btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.8.0/Cal-Nspire-1.8.0-mac-arm64.dmg">Für Apple-Chip laden</a>
+        <p class="file mono" data-file>Cal-Nspire-1.10.0-mac-arm64.dmg</p>
+        <p class="size mono"><span data-size>120 MB</span> · DMG</p>
+        <a class="btn btn-primary btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.10.0/Cal-Nspire-1.10.0-mac-arm64.dmg">Für Apple-Chip laden</a>
       </article>
 
       <article class="dl-card" data-platform="mac-x64">
@@ -240,9 +263,9 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.59 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.21z"/></svg>
           <div><h3>macOS</h3><p class="mono">Intel-Chip</p></div>
         </div>
-        <p class="file mono" data-file>Cal-Nspire-1.8.0-mac-x64.dmg</p>
-        <p class="size mono"><span data-size>124 MB</span> · DMG</p>
-        <a class="btn btn-ghost btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.8.0/Cal-Nspire-1.8.0-mac-x64.dmg">Für Intel laden</a>
+        <p class="file mono" data-file>Cal-Nspire-1.10.0-mac-x64.dmg</p>
+        <p class="size mono"><span data-size>127 MB</span> · DMG</p>
+        <a class="btn btn-ghost btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.10.0/Cal-Nspire-1.10.0-mac-x64.dmg">Für Intel laden</a>
       </article>
 
       <article class="dl-card" data-platform="win-x64">
@@ -251,9 +274,9 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.1l7.4-1v7.2H3V5.1zm8.3-1.1L21 2.6v8.7h-9.7V4zM3 12.7h7.4v7.2L3 18.9v-6.2zm8.3 0H21v8.7l-9.7-1.4v-7.3z"/></svg>
           <div><h3>Windows</h3><p class="mono">10 / 11 · 64-Bit</p></div>
         </div>
-        <p class="file mono" data-file>Cal-Nspire-1.8.0-win-x64.exe</p>
-        <p class="size mono"><span data-size>118 MB</span> · Installer</p>
-        <a class="btn btn-ghost btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.8.0/Cal-Nspire-1.8.0-win-x64.exe">Für Windows laden</a>
+        <p class="file mono" data-file>Cal-Nspire-1.10.0-win-x64.exe</p>
+        <p class="size mono"><span data-size>120 MB</span> · Installer</p>
+        <a class="btn btn-ghost btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.10.0/Cal-Nspire-1.10.0-win-x64.exe">Für Windows laden</a>
       </article>
 
       <article class="dl-card dl-card-src">
@@ -262,13 +285,12 @@
           <div><h3>Quellcode</h3><p class="mono">Linux · selbst bauen</p></div>
         </div>
         <div class="code"><code id="clone-cmd">git clone https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS.git</code><button class="copy" data-copy="#clone-cmd" aria-label="Befehl kopieren">Kopieren</button></div>
-        <p class="size mono">Node.js 20+ · npm install · npm start</p>
         <a class="btn btn-ghost btn-block" href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">Auf GitHub öffnen ↗</a>
       </article>
     </div>
 
-    <!-- Installation -->
-    <div class="install">
+    <details class="install">
+      <summary><span>Erster Start: macOS oder Windows warnt?</span><span class="mono faint">So öffnest du die App</span></summary>
       <div class="tabs" role="tablist" aria-label="Installation">
         <button role="tab" aria-selected="true" aria-controls="inst-mac" id="tab-mac">macOS</button>
         <button role="tab" aria-selected="false" aria-controls="inst-win" id="tab-win">Windows</button>
@@ -278,7 +300,7 @@
           <li><span>1</span><p><b>DMG öffnen</b> und die App in den Ordner „Programme“ ziehen.</p></li>
           <li><span>2</span><p><b>Erster Start:</b> macOS blockiert die App, weil sie nicht bei Apple registriert ist.</p></li>
           <li><span>3</span><p><b>Systemeinstellungen → Datenschutz &amp; Sicherheit → „Dennoch öffnen“.</b> Nur einmal nötig.</p></li>
-          <li><span>4</span><p><b>Rechner per USB einstecken</b> und einschalten. Er erscheint nach einer Sekunde links unter „Rechner“.</p></li>
+          <li><span>4</span><p><b>Rechner per USB einstecken</b> und einschalten. Er erscheint links unter „Rechner“.</p></li>
         </ol>
       </div>
       <div class="tabpanel" id="inst-win" role="tabpanel" aria-labelledby="tab-win" hidden>
@@ -289,49 +311,30 @@
           <li><span>4</span><p><b>Rechner einstecken</b> – unter Windows 10/11 ist kein zusätzlicher Treiber nötig.</p></li>
         </ol>
       </div>
-    </div>
+    </details>
+    <p class="dl-more"><a href="/aenderungen">Was ist neu? Alle Änderungen <span class="arr">→</span></a></p>
   </div>
 </section>
 
-<!-- ============ 06 Änderungen ============ -->
-<section class="section section-alt" id="changelog" data-section="changelog">
-  <div class="wrap">
-    <p class="kicker"><span>06</span> / Änderungen</p>
-    <div class="section-head">
-      <h2>Jede Woche<br><span class="accent">besser.</span></h2>
-      <p>Live aus der <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/blob/main/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG.md</a> auf GitHub.</p>
-    </div>
-    <div class="timeline" id="timeline">
-      <article class="rel"><div class="rel-head"><span class="mono ver">1.7.0</span><span class="mono faint">11. Dezember 2026</span></div>
-        <div class="rel-body"><h4>Schwebender Rechner</h4><ul><li>„Rechner steuern“ öffnet den Rechner als eigenes Fenster, das frei auf dem Bildschirm schwebt.</li></ul>
-        <h4>Geteilte Ordner mit Code</h4><ul><li>Ordner anlegen, Code teilen, Dateien gemeinsam nutzen. Dateien verschwinden nach 30 Tagen.</li></ul>
-        <h4>Automatische Updates</h4><ul><li>Neue Versionen werden beim Start und alle 4 Stunden gesucht und beim Beenden installiert.</li></ul></div></article>
-      <article class="rel"><div class="rel-head"><span class="mono ver">1.6.1</span><span class="mono faint">11. Dezember 2026</span></div>
-        <div class="rel-body"><ul><li>Rechner steuern im Gehäuse wie beim CX II-T CAS; „Formel schreiben“ als Leiste neben dem Rechner.</li></ul></div></article>
-      <article class="rel"><div class="rel-head"><span class="mono ver">1.6.0</span><span class="mono faint">9. Dezember 2026</span></div>
-        <div class="rel-body"><ul><li>Seiten einfügen, Notes, Python und TI-Basic bearbeiten, „Am Rechner öffnen“.</li></ul></div></article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 07 FAQ ============ -->
+<!-- ============ 06 FAQ ============ -->
 <section class="section" id="faq" data-section="faq">
   <div class="wrap faq-wrap">
     <div>
-      <p class="kicker"><span>07</span> / FAQ</p>
+      <p class="kicker"><span>06</span> / FAQ</p>
       <h2>Fragen?</h2>
-      <p class="lead-sm">Nicht dabei? Stell sie auf <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+      <p class="lead-sm">Nicht dabei? Stell sie auf <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/issues" target="_blank" rel="noopener">GitHub</a> oder schreib eine E-Mail (Adresse im <a href="/impressum">Impressum</a>).</p>
     </div>
     <div class="faq">
-      <details open><summary>Kostet die App etwas?</summary><p>Nein. Die App ist kostenlos und Open Source (GPL-3.0). Es gibt keine Pro-Version, kein Abo und keine Werbung.</p></details>
+      <details open><summary>Kostet die App etwas?</summary><p>Nein. Cal-Nspire ist kostenlos und Open Source (GPL-3.0). Es gibt keine Pro-Version, kein Abo und keine Werbung. Nur wenn du die KI-Leiste nutzt, zahlst du den KI-Anbieter direkt – siehe nächste Frage.</p></details>
+      <details><summary>Was kostet die KI?</summary><p>Du brauchst einen API-Schlüssel von Anthropic (Claude), OpenAI (ChatGPT) oder Google (Gemini) – das ist nicht dasselbe wie ein ChatGPT-Abo. Abgerechnet wird beim Anbieter nach Verbrauch, ein Dokument kostet meist nur wenige Rappen. Gemini hat ein kostenloses Kontingent. Ohne Schlüssel funktioniert alles andere wie gewohnt.</p></details>
+      <details><summary>Welche Daten gehen wohin?</summary><p>Dateien gehen per USB direkt vom Computer auf den Rechner. Ins Internet geht nur: die Suche nach Updates (GitHub), Dateien, die du in einen geteilten Ordner legst (Server in Frankfurt, nach 30 Tagen gelöscht), und – wenn du sie nutzt – deine Nachrichten an die KI, direkt zum gewählten Anbieter. Details stehen in der <a href="/datenschutz">Datenschutzerklärung</a>.</p></details>
       <details><summary>Welche Rechner werden unterstützt?</summary><p>Alle Modelle der CX-II-Reihe: TI-Nspire CX II-T CAS, CX II-T, CX II CAS und CX II. Ältere Modelle (CX, CX CAS) sind nicht getestet.</p></details>
-      <details><summary>Brauche ich die TI-Nspire-Software?</summary><p>Nein. Die App spricht direkt per USB mit dem Rechner. Ist die TI-Software geöffnet, wartet die App, bis sie geschlossen ist. Doppelklick auf eine .tns-Datei öffnet sie trotzdem in der TI-Software, wenn sie installiert ist.</p></details>
-      <details><summary>Wo liegen meine Dateien?</summary><p>Auf deinem Computer (Standard: <code>Dokumente/TI-Nspire CX</code>) und auf deinem Rechner. Nur Dateien, die du in einen geteilten Ordner ziehst, werden auf einen Server hochgeladen. Sie sind für alle mit dem Code sichtbar und werden nach 30 Tagen gelöscht.</p></details>
-      <details><summary>Warum warnt macOS oder Windows beim ersten Start?</summary><p>Die App ist nicht bei Apple bzw. Microsoft kostenpflichtig signiert. Der Code ist offen auf GitHub, die Installer baut GitHub Actions automatisch aus diesem Code. Die Schritte zum Öffnen stehen oben im Download-Bereich.</p></details>
+      <details><summary>Brauche ich die TI-Nspire-Software?</summary><p>Nein. Die App spricht direkt per USB mit dem Rechner. Ist die TI-Software geöffnet, wartet die App, bis sie geschlossen ist.</p></details>
+      <details><summary>Warum warnt macOS oder Windows beim ersten Start?</summary><p>Die App ist nicht kostenpflichtig bei Apple bzw. Microsoft signiert. Der Code ist offen auf GitHub, die Installer baut GitHub Actions automatisch aus diesem Code. Die Schritte zum Öffnen stehen oben im Download-Bereich.</p></details>
       <details><summary>Kann ich auf dem Rechner etwas kaputt machen?</summary><p>Der Rechner hat keinen Papierkorb: Löschen auf dem Rechner ist endgültig. Sonst gilt: Kabel ziehen ist jederzeit erlaubt, eine laufende Übertragung bricht sauber ab.</p></details>
       <details><summary>Ist das eine offizielle App von Texas Instruments?</summary><p>Nein. Cal-Nspire ist ein unabhängiges Schülerprojekt und steht in keiner Verbindung zu Texas Instruments.</p></details>
       <details><summary>Hiess die App früher anders?</summary><p>Ja. Bis Version 1.7 hiess sie „Nspire Datei-Manager“. Wer sie schon installiert hat, bekommt das Update auf Cal-Nspire automatisch. Einstellungen, geteilte Ordner und gemerkte Formeln bleiben erhalten.</p></details>
-      <details><summary>Wie stelle ich automatische Updates ab?</summary><p>Ab Version 1.8 über das Zahnrad oben rechts in der App (⌘, bzw. Strg+,) → <b>Updates</b>. Dort siehst du auch die installierte Version und kannst von Hand nach Updates suchen.</p></details>
+      <details><summary>Wie stelle ich automatische Updates ab?</summary><p>Über das Zahnrad oben rechts in der App (⌘, bzw. Strg+,) → <b>Updates</b>. Dort siehst du auch die installierte Version und kannst von Hand nach Updates suchen.</p></details>
     </div>
   </div>
 </section>
@@ -340,7 +343,7 @@
 <section class="final">
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap final-inner">
-    <p class="mono faint">Open Source · Kostenlos</p>
+    <img class="final-icon" src="/assets/img/app-icon-256.png" width="112" height="112" alt="">
     <h2>Mach deinen Rechner<br><span class="accent">digital.</span></h2>
     <div class="cta-row center">
       <a class="btn btn-primary" href="#download" data-dl="auto"><span data-dl-label>Herunterladen</span></a>
@@ -350,22 +353,25 @@
 </section>
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
       <span class="wordmark">CAL-<b>NSPIRE</b></span>
-      <p>Dateien verwalten, teilen und den TI-Nspire CX II live am Computer bedienen. Kostenlos und Open Source.</p>
+      <p>Dateien übertragen und teilen, den TI-Nspire CX II live am Computer bedienen und mit deiner KI Dokumente erstellen. Kostenlos und Open Source.</p>
+      <p class="mono faint">Keine Cookies · Kein Tracking</p>
     </div>
-    <div><p class="mono faint">Produkt</p><a href="#funktionen">Funktionen</a><a href="#rechner">Rechner steuern</a><a href="#download">Download</a><a href="#changelog">Änderungen</a></div>
-    <div><p class="mono faint">Hilfe</p><a href="#faq">FAQ</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS#readme" target="_blank" rel="noopener">Anleitung</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/issues" target="_blank" rel="noopener">Fehler melden</a></div>
-    <div><p class="mono faint">Code</p><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases" target="_blank" rel="noopener">Releases</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/blob/main/LICENSE" target="_blank" rel="noopener">Lizenz GPL-3.0</a></div>
+    <div><p class="mono faint">Produkt</p><a href="/#funktionen">Funktionen</a><a href="/#ki">KI-Leiste</a><a href="/#download">Download</a><a href="/aenderungen">Änderungen</a></div>
+    <div><p class="mono faint">Hilfe</p><a href="/#faq">FAQ</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS#readme" target="_blank" rel="noopener">Anleitung</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/issues" target="_blank" rel="noopener">Fehler melden</a></div>
+    <div><p class="mono faint">Rechtliches</p><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/blob/main/LICENSE" target="_blank" rel="noopener">Lizenz GPL-3.0</a></div>
   </div>
   <div class="wrap footer-bottom">
-    <span class="mono">© 2026 HaserAi</span>
+    <span class="mono">© <span data-year>2026</span> Fahaad · HaserAi</span>
     <span class="disclaimer">TI-Nspire ist eine Marke von Texas Instruments. Dieses Projekt ist unabhängig und nicht mit Texas Instruments verbunden.</span>
   </div>
 </footer>
+<!-- /FOOTER -->
 
-<script src="assets/js/main.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
 </body>
 </html>

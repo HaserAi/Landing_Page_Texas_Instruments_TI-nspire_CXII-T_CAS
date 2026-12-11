@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" width="1000" height="820" role="img" aria-labelledby="hero-t">
+<title id="hero-t">Illustration: Laptop mit der App Cal-Nspire, per USB-Kabel mit einem TI-Nspire-Rechner verbunden</title>
+<style>
+  .f1{animation:fl 6s ease-in-out infinite}
+  .f2{animation:fl 7s ease-in-out -2.3s infinite}
+  .f3{animation:fl 6.6s ease-in-out -4.1s infinite}
+  @keyframes fl{50%{transform:translateY(-9px)}}
+  .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:dr 7s ease-in-out infinite}
+  @keyframes dr{0%{stroke-dashoffset:100}30%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .blink{animation:bl 1.2s steps(2,start) infinite}
+  @keyframes bl{50%{opacity:0}}
+  .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+  .tw2{transform-box:fill-box;transform-origin:center;animation:tw 3.8s ease-in-out -1.5s infinite}
+  @keyframes tw{50%{transform:scale(.72) rotate(18deg)}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:pg 2.4s ease-out infinite}
+  @keyframes pg{0%{transform:scale(.4);opacity:.9}80%,100%{transform:scale(1.6);opacity:0}}
+  .glow{animation:gw 2.8s ease-in-out infinite}
+  @keyframes gw{50%{opacity:.55}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.mv{display:none}}
+</style>
+  <g id="flaeche">
+    <clipPath id="clip-flaeche"><rect width="1000" height="820" rx="36"/></clipPath>
+    <rect width="1000" height="820" rx="36" fill="#2d81ff"/>
+    <path d="M40 0V820M80 0V820M120 0V820M160 0V820M200 0V820M240 0V820M280 0V820M320 0V820M360 0V820M400 0V820M440 0V820M480 0V820M520 0V820M560 0V820M600 0V820M640 0V820M680 0V820M720 0V820M760 0V820M800 0V820M840 0V820M880 0V820M920 0V820M960 0V820M0 40H1000M0 80H1000M0 120H1000M0 160H1000M0 200H1000M0 240H1000M0 280H1000M0 320H1000M0 360H1000M0 400H1000M0 440H1000M0 480H1000M0 520H1000M0 560H1000M0 600H1000M0 640H1000M0 680H1000M0 720H1000M0 760H1000M0 800H1000" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" fill="none" clip-path="url(#clip-flaeche)"/>
+  </g>
+  <g id="kabel" stroke-linecap="round" fill="none">
+    <path d="M690 597C712 597 712 560 712 490C712 330 748 214 826 222C872 226 878 270 874 296" stroke="#141414" stroke-width="16"/>
+    <path d="M690 597C712 597 712 560 712 490C712 330 748 214 826 222C872 226 878 270 874 296" stroke="#efe7d6" stroke-width="7"/>
+    <rect x="676" y="588" width="22" height="18" rx="4" fill="#141414"/><rect x="862" y="290" width="26" height="28" rx="5" fill="#141414" transform="rotate(8 875 304)"/>
+  </g>
+  <g id="daten" class="mv">
+    <circle r="8" fill="#ff6a3d" stroke="#141414" stroke-width="3.5"><animateMotion dur="3.2s" repeatCount="indefinite" path="M690 597C712 597 712 560 712 490C712 330 748 214 826 222C872 226 878 270 874 296"/></circle>
+    <circle r="8" fill="#ffffff" stroke="#141414" stroke-width="3.5"><animateMotion dur="3.2s" begin="-1.6s" repeatCount="indefinite" path="M690 597C712 597 712 560 712 490C712 330 748 214 826 222C872 226 878 270 874 296" keyPoints="1;0" keyTimes="0;1" calcMode="linear"/></circle>
+  </g>
+  <g id="laptop" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="82" y="224" width="560" height="360" rx="22" fill="#1c62d6" stroke="none"/>
+      <path d="M36 572H664L684 600Q688 610 676 610H24Q12 610 16 600Z" transform="translate(12 10)" fill="#1c62d6" stroke="none"/>
+      <rect x="70" y="210" width="560" height="360" rx="22" fill="#efe7d6" stroke-width="6"/>
+      <rect x="86" y="226" width="528" height="328" rx="10" fill="#ffffff" stroke-width="4.5"/>
+      <clipPath id="laptop-in"><rect x="86" y="226" width="528" height="328" rx="10"/></clipPath>
+      <g clip-path="url(#laptop-in)"><rect x="86" y="226" width="143" height="328" fill="#dce9ff" stroke="none"/>
+    <path d="M229 226V554" stroke-width="3.5"/><rect x="100" y="247" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M122 253H185.7" stroke-width="5" stroke-opacity=".45"/><rect x="100" y="277" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M122 283H172.05" stroke-width="5" stroke-opacity=".45"/><rect x="100" y="307" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M122 313H194.8" stroke-width="5" stroke-opacity=".45"/><rect x="100" y="337" width="12" height="12" rx="3" fill="#ff6a3d" stroke="none"/>
+      <path d="M122 343H167.5" stroke-width="5" stroke-opacity=".45"/><rect x="100" y="367" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M122 373H181.15" stroke-width="5" stroke-opacity=".45"/><path d="M245 247Q245 244 248 244H258L265 251V267Q265 270 262 270H248Q245 270 245 267Z" fill="#ffffff" stroke-width="3"/><path d="M277 257H487.4" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M568 257H598" stroke-width="5" stroke-opacity=".2"/><path d="M245 283Q245 280 248 280H258L265 287V303Q265 306 262 306H248Q245 306 245 303Z" fill="#ffffff" stroke-width="3"/><path d="M277 293H434.79999999999995" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M568 293H598" stroke-width="5" stroke-opacity=".2"/><rect x="237" y="310" width="369" height="34" rx="8" fill="#2d81ff" fill-opacity=".16" stroke="none"/><path d="M245 319Q245 316 248 316H258L265 323V339Q265 342 262 342H248Q245 342 245 339Z" fill="#ff6a3d" stroke-width="3"/><path d="M277 329H513.7" stroke-width="5" stroke-opacity="0.75"/>
+       <path d="M568 329H598" stroke-width="5" stroke-opacity=".2"/><path d="M245 355Q245 352 248 352H258L265 359V375Q265 378 262 378H248Q245 378 245 375Z" fill="#ffffff" stroke-width="3"/><path d="M277 365H408.5" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M568 365H598" stroke-width="5" stroke-opacity=".2"/><path d="M245 391Q245 388 248 388H258L265 395V411Q265 414 262 414H248Q245 414 245 411Z" fill="#ffffff" stroke-width="3"/><path d="M277 401H461.1" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M568 401H598" stroke-width="5" stroke-opacity=".2"/><path d="M245 427Q245 424 248 424H258L265 431V447Q265 450 262 450H248Q245 450 245 447Z" fill="#ffffff" stroke-width="3"/><path d="M277 437H447.95000000000005" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M568 437H598" stroke-width="5" stroke-opacity=".2"/><path d="M245 463Q245 460 248 460H258L265 467V483Q265 486 262 486H248Q245 486 245 483Z" fill="#ffffff" stroke-width="3"/><path d="M277 473H487.4" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M568 473H598" stroke-width="5" stroke-opacity=".2"/></g>
+      <rect x="86" y="226" width="528" height="328" rx="10" fill="none" stroke-width="4.5"/>
+      <path d="M36 572H664L684 600Q688 610 676 610H24Q12 610 16 600Z" fill="#efe7d6" stroke-width="6"/>
+      <path d="M300 572V580Q300 586 306 586H394Q400 586 400 580V572" fill="none" stroke-width="4"/>
+    </g>
+  <g class="f1"><g id="rechner" transform="translate(846 518) rotate(8) scale(0.56)">
+    <clipPath id="rechner-scr"><rect x="-140" y="-300" width="280" height="210" rx="20"/></clipPath>
+    <rect x="-166" y="-330" width="364" height="700" rx="64" fill="#1c62d6"/>
+    <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-182" y="-350" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="10.7"/>
+      <rect x="-140" y="-300" width="280" height="210" rx="20" fill="#ffffff" stroke-width="8.9"/>
+      <path d="M-124 -150H124M-90 -286V-104" stroke-width="4.5" stroke-opacity=".3" fill="none"/>
+      <path class="draw" pathLength="100" d="M-118 -118C-72 -118 -52 -252 0 -232S72 -126 118 -268" fill="none" stroke-width="8"/>
+      <circle cx="0" cy="-232" r="13" fill="#ff6a3d" stroke-width="5.4"/>
+      <circle cx="0" cy="7" r="60" fill="#efe7d6" stroke-width="8.9"/>
+      <circle cx="0" cy="7" r="17" fill="#141414" stroke="none"/>
+      <g stroke-width="7.1"><rect x="-128" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="103" width="66" height="42" rx="12" fill="none"/><rect x="62" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="178" width="66" height="42" rx="12" fill="none"/><rect x="62" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="253" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="253" width="66" height="42" rx="12" fill="none"/><rect x="62" y="253" width="66" height="42" rx="12" fill="#ff6a3d"/></g>
+    </g>
+  </g></g>
+  <g class="f2"><g id="karte-usb" stroke="#141414" stroke-linejoin="round">
+    <rect x="98" y="127" width="191" height="44.2" rx="12" fill="#141414" fill-opacity=".22" stroke="none"/>
+    <rect x="92" y="120" width="191" height="44.2" rx="12" fill="#fbf8f1" stroke-width="4.5"/>
+    <circle class="" cx="114" cy="142.1" r="6" fill="#2fbf71" stroke-width="3"/>
+    <text x="128" y="148.22" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="700" stroke="none" fill="#141414"><tspan fill="#2d81ff">USB</tspan> verbunden</text>
+  </g></g>
+  <g class="f3"><g id="karte-ki" stroke="#141414" stroke-linejoin="round">
+    <rect x="566" y="77" width="215" height="44.2" rx="12" fill="#141414" fill-opacity=".22" stroke="none"/>
+    <rect x="560" y="70" width="215" height="44.2" rx="12" fill="#fbf8f1" stroke-width="4.5"/>
+    <text x="578" y="98.22" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="700" stroke="none" fill="#141414"><tspan fill="#2d81ff">KI</tspan> Notes erstellt</text>
+  </g></g>
+  <g class="f2"><g id="karte-code" stroke="#141414" stroke-linejoin="round">
+    <rect x="156" y="707" width="184" height="44.2" rx="12" fill="#141414" fill-opacity=".22" stroke="none"/>
+    <rect x="150" y="700" width="184" height="44.2" rx="12" fill="#fbf8f1" stroke-width="4.5"/>
+    <text x="168" y="728.22" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="700" stroke="none" fill="#141414"><tspan fill="#2d81ff">CODE</tspan> K7F · 29Q</text>
+  </g></g>
+  <g class="tw"><path d="M900 70C904.16 91.84 904.16 91.84 926 96C904.16 100.16 904.16 100.16 900 122C895.84 100.16 895.84 100.16 874 96C895.84 91.84 895.84 91.84 900 70Z" fill="#ff6a3d" stroke="#141414" stroke-width="4" stroke-linejoin="round"/></g>
+  <g class="tw2"><path d="M52 622C54.88 637.12 54.88 637.12 70 640C54.88 642.88 54.88 642.88 52 658C49.12 642.88 49.12 642.88 34 640C49.12 637.12 49.12 637.12 52 622Z" fill="#efe7d6" stroke="#141414" stroke-width="4" stroke-linejoin="round"/></g>
+</svg>

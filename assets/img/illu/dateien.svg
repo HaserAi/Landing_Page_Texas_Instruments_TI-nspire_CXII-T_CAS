@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="dateien-t">
+<title id="dateien-t">Illustration: Dokumente fliegen zwischen einem Ordner auf dem Computer und dem Rechner hin und her</title>
+<style>
+  .f1{animation:fl 6s ease-in-out infinite}
+  .f2{animation:fl 7s ease-in-out -2.3s infinite}
+  .f3{animation:fl 6.6s ease-in-out -4.1s infinite}
+  @keyframes fl{50%{transform:translateY(-9px)}}
+  .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:dr 7s ease-in-out infinite}
+  @keyframes dr{0%{stroke-dashoffset:100}30%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .blink{animation:bl 1.2s steps(2,start) infinite}
+  @keyframes bl{50%{opacity:0}}
+  .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+  .tw2{transform-box:fill-box;transform-origin:center;animation:tw 3.8s ease-in-out -1.5s infinite}
+  @keyframes tw{50%{transform:scale(.72) rotate(18deg)}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:pg 2.4s ease-out infinite}
+  @keyframes pg{0%{transform:scale(.4);opacity:.9}80%,100%{transform:scale(1.6);opacity:0}}
+  .glow{animation:gw 2.8s ease-in-out infinite}
+  @keyframes gw{50%{opacity:.55}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.mv{display:none}}
+</style>
+  <g id="flaeche">
+    <clipPath id="clip-flaeche"><rect width="800" height="600" rx="36"/></clipPath>
+    <rect width="800" height="600" rx="36" fill="#2d81ff"/>
+    <path d="M40 0V600M80 0V600M120 0V600M160 0V600M200 0V600M240 0V600M280 0V600M320 0V600M360 0V600M400 0V600M440 0V600M480 0V600M520 0V600M560 0V600M600 0V600M640 0V600M680 0V600M720 0V600M760 0V600M0 40H800M0 80H800M0 120H800M0 160H800M0 200H800M0 240H800M0 280H800M0 320H800M0 360H800M0 400H800M0 440H800M0 480H800M0 520H800M0 560H800" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" fill="none" clip-path="url(#clip-flaeche)"/>
+  </g>
+  <g id="wege" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16" opacity=".9">
+    <path d="M300 250C380 120 470 120 540 210"/><path d="M560 420C470 520 360 520 300 430"/>
+  </g>
+  <g id="pfeile" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 186L542 212L512 222"/><path d="M322 418L298 430L314 452"/>
+  </g>
+  <g id="ordner" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 238Q70 220 88 220H160Q170 220 177.5 226L187.5 236Q192.5 242 205 242H302Q320 242 320 260V402Q320 420 302 420H88Q70 420 70 402Z" transform="translate(10 12)" fill="#1c62d6" stroke="none"/>
+    <path d="M70 238Q70 220 88 220H160Q170 220 177.5 226L187.5 236Q192.5 242 205 242H302Q320 242 320 260V402Q320 420 302 420H88Q70 420 70 402Z" fill="#efe7d6" stroke-width="6"/>
+    <rect x="70" y="270" width="250" height="150" rx="18" fill="#fbf8f1" stroke-width="6"/>
+  </g>
+  <g transform="translate(112 300)"><path d="M0 3Q0 0 3 0H13L20 7V23Q20 26 17 26H3Q0 26 0 23Z" fill="#ffffff" stroke-width="4"/><path d="M36 3Q36 0 39 0H49L56 7V23Q56 26 53 26H39Q36 26 36 23Z" fill="#ff6a3d" stroke-width="4"/><path d="M72 3Q72 0 75 0H85L92 7V23Q92 26 89 26H75Q72 26 72 23Z" fill="#ffffff" stroke-width="4"/></g>
+  <path d="M112 360H270" stroke="#141414" stroke-width="5" stroke-linecap="round" stroke-opacity=".35"/>
+  <g class="f1"><g id="rechner" transform="translate(640 320) rotate(8) scale(0.5)">
+    <clipPath id="rechner-scr"><rect x="-140" y="-300" width="280" height="210" rx="20"/></clipPath>
+    <rect x="-166" y="-330" width="364" height="700" rx="64" fill="#1c62d6"/>
+    <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-182" y="-350" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="12"/>
+      <rect x="-140" y="-300" width="280" height="210" rx="20" fill="#ffffff" stroke-width="10"/>
+      <rect x="-140" y="-300" width="280" height="40" rx="0" fill="#dce9ff" stroke="none" clip-path="url(#rechner-scr)"/>
+      <path d="M-140 -260H140" stroke-width="6"/>
+      <path d="M-116 -280H-20" stroke-width="10" stroke="#2d81ff"/>
+      <path d="M-116 -228H96M-116 -196H70M-116 -164H110M-116 -132H40" stroke-width="8" stroke-opacity=".55"/>
+      <circle cx="0" cy="7" r="60" fill="#efe7d6" stroke-width="10"/>
+      <circle cx="0" cy="7" r="17" fill="#141414" stroke="none"/>
+      <g stroke-width="8"><rect x="-128" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="103" width="66" height="42" rx="12" fill="none"/><rect x="62" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="178" width="66" height="42" rx="12" fill="none"/><rect x="62" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="253" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="253" width="66" height="42" rx="12" fill="none"/><rect x="62" y="253" width="66" height="42" rx="12" fill="#ff6a3d"/></g>
+    </g>
+  </g></g>
+  <g class="mv">
+    <g><g id="flug-1" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-46 -49Q-46 -59 -36 -59H18L46 -31V49Q46 59 36 59H-36Q-46 59 -46 49Z" transform="translate(8 9)" fill="#1c62d6" stroke="none"/>
+    <path d="M-46 -49Q-46 -59 -36 -59H18L46 -31V49Q46 59 36 59H-36Q-46 59 -46 49Z" fill="#ffffff" stroke-width="5"/>
+    <path d="M18 -59V-37Q18 -31 24 -31H46" fill="#efe7d6" stroke-width="5"/>
+    <path d="M-30 -19H3M-30 -4H12M-30 11H21" stroke-width="3.5" stroke-opacity=".5" fill="none"/>
+    <rect x="-34" y="23" width="60" height="24" rx="7" fill="#2d81ff" stroke-width="3"/>
+    <text x="-4" y="40.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ffffff" stroke="none">.tns</text>
+  </g>
+      <animateMotion dur="4.2s" repeatCount="indefinite" path="M300 250C380 120 470 120 540 210" keyTimes="0;1" keyPoints="0;1" calcMode="spline" keySplines=".45 0 .35 1"/>
+      <animate attributeName="opacity" dur="4.2s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.12;.82;1"/>
+    </g>
+  </g>
+  <g class="f3"><g id="dokument" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M330 310Q330 300 340 300H403L434 331V422Q434 432 424 432H340Q330 432 330 422Z" transform="translate(8 9)" fill="#1c62d6" stroke="none"/>
+    <path d="M330 310Q330 300 340 300H403L434 331V422Q434 432 424 432H340Q330 432 330 422Z" fill="#ffffff" stroke-width="5"/>
+    <path d="M403 300V325Q403 331 409 331H434" fill="#efe7d6" stroke-width="5"/>
+    <path d="M346 343H385.6M346 358H396.4M346 373H407.2" stroke-width="3.5" stroke-opacity=".5" fill="none"/>
+    <rect x="342" y="396" width="60" height="24" rx="7" fill="#ff6a3d" stroke-width="3"/>
+    <text x="372" y="413.5" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ffffff" stroke="none">.tns</text>
+  </g></g>
+</svg>

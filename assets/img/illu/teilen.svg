@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="teilen-t">
+<title id="teilen-t">Illustration: Ein geteilter Ordner mit Code in der Mitte, drei Rechner aus der Klasse holen sich die Dateien</title>
+<style>
+  .f1{animation:fl 6s ease-in-out infinite}
+  .f2{animation:fl 7s ease-in-out -2.3s infinite}
+  .f3{animation:fl 6.6s ease-in-out -4.1s infinite}
+  @keyframes fl{50%{transform:translateY(-9px)}}
+  .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:dr 7s ease-in-out infinite}
+  @keyframes dr{0%{stroke-dashoffset:100}30%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .blink{animation:bl 1.2s steps(2,start) infinite}
+  @keyframes bl{50%{opacity:0}}
+  .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+  .tw2{transform-box:fill-box;transform-origin:center;animation:tw 3.8s ease-in-out -1.5s infinite}
+  @keyframes tw{50%{transform:scale(.72) rotate(18deg)}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:pg 2.4s ease-out infinite}
+  @keyframes pg{0%{transform:scale(.4);opacity:.9}80%,100%{transform:scale(1.6);opacity:0}}
+  .glow{animation:gw 2.8s ease-in-out infinite}
+  @keyframes gw{50%{opacity:.55}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.mv{display:none}}
+</style>
+  <g id="flaeche">
+    <clipPath id="clip-flaeche"><rect width="800" height="600" rx="36"/></clipPath>
+    <rect width="800" height="600" rx="36" fill="#2d81ff"/>
+    <path d="M40 0V600M80 0V600M120 0V600M160 0V600M200 0V600M240 0V600M280 0V600M320 0V600M360 0V600M400 0V600M440 0V600M480 0V600M520 0V600M560 0V600M600 0V600M640 0V600M680 0V600M720 0V600M760 0V600M0 40H800M0 80H800M0 120H800M0 160H800M0 200H800M0 240H800M0 280H800M0 320H800M0 360H800M0 400H800M0 440H800M0 480H800M0 520H800M0 560H800" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" fill="none" clip-path="url(#clip-flaeche)"/>
+  </g>
+  <g id="wege" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16"><path d="M320 340C250 380 190 330 160 360"/><path d="M480 340C550 380 610 330 640 360"/><path d="M400 360V410"/></g>
+  <g class="mv"><circle r="8" fill="#ff6a3d" stroke="#141414" stroke-width="3.5"><animateMotion dur="2.6s" begin="0s" repeatCount="indefinite" path="M320 340C250 380 190 330 160 360"/></circle><circle r="8" fill="#ff6a3d" stroke="#141414" stroke-width="3.5"><animateMotion dur="2.6s" begin="-0.9s" repeatCount="indefinite" path="M480 340C550 380 610 330 640 360"/></circle><circle r="8" fill="#ff6a3d" stroke="#141414" stroke-width="3.5"><animateMotion dur="2.6s" begin="-1.8s" repeatCount="indefinite" path="M400 360V410"/></circle></g>
+  <g id="ordner" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M270 168Q270 150 288 150H363.6Q374 150 381.8 156L392.2 166Q397.4 172 410.4 172H512Q530 172 530 190V332Q530 350 512 350H288Q270 350 270 332Z" transform="translate(10 12)" fill="#1c62d6" stroke="none"/>
+    <path d="M270 168Q270 150 288 150H363.6Q374 150 381.8 156L392.2 166Q397.4 172 410.4 172H512Q530 172 530 190V332Q530 350 512 350H288Q270 350 270 332Z" fill="#efe7d6" stroke-width="6"/>
+    <rect x="270" y="200" width="260" height="150" rx="18" fill="#fbf8f1" stroke-width="6"/>
+  </g>
+  <g id="code">
+    <rect x="296" y="240" width="208" height="58" rx="12" fill="#ffffff" stroke="#141414" stroke-width="4.5" stroke-dasharray="10 7"/>
+    <text x="400" y="279" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="28" font-weight="800" letter-spacing="3" fill="#2d81ff">K7F·29Q</text>
+  </g>
+  <g class="f1"><g id="rechner-1" transform="translate(140 420) rotate(-12) scale(0.24)">
+    <clipPath id="rechner-1-scr"><rect x="-140" y="-300" width="280" height="210" rx="20"/></clipPath>
+    <rect x="-166" y="-330" width="364" height="700" rx="64" fill="#1c62d6"/>
+    <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-182" y="-350" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="25"/>
+      <rect x="-140" y="-300" width="280" height="210" rx="20" fill="#ffffff" stroke-width="20.8"/>
+      <rect x="-140" y="-300" width="280" height="40" rx="0" fill="#dce9ff" stroke="none" clip-path="url(#rechner-1-scr)"/>
+      <path d="M-140 -260H140" stroke-width="12.5"/>
+      <path d="M-116 -280H-20" stroke-width="20.8" stroke="#2d81ff"/>
+      <path d="M-116 -228H96M-116 -196H70M-116 -164H110M-116 -132H40" stroke-width="16.7" stroke-opacity=".55"/>
+      <circle cx="0" cy="7" r="60" fill="#efe7d6" stroke-width="20.8"/>
+      <circle cx="0" cy="7" r="17" fill="#141414" stroke="none"/>
+      <g stroke-width="16.7"><rect x="-128" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="103" width="66" height="42" rx="12" fill="none"/><rect x="62" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="178" width="66" height="42" rx="12" fill="none"/><rect x="62" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="253" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="253" width="66" height="42" rx="12" fill="none"/><rect x="62" y="253" width="66" height="42" rx="12" fill="#ff6a3d"/></g>
+    </g>
+  </g></g><g class="f2"><g id="rechner-2" transform="translate(660 420) rotate(12) scale(0.24)">
+    <clipPath id="rechner-2-scr"><rect x="-140" y="-300" width="280" height="210" rx="20"/></clipPath>
+    <rect x="-166" y="-330" width="364" height="700" rx="64" fill="#1c62d6"/>
+    <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-182" y="-350" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="25"/>
+      <rect x="-140" y="-300" width="280" height="210" rx="20" fill="#ffffff" stroke-width="20.8"/>
+      <rect x="-140" y="-300" width="280" height="40" rx="0" fill="#dce9ff" stroke="none" clip-path="url(#rechner-2-scr)"/>
+      <path d="M-140 -260H140" stroke-width="12.5"/>
+      <path d="M-116 -280H-20" stroke-width="20.8" stroke="#2d81ff"/>
+      <path d="M-116 -228H96M-116 -196H70M-116 -164H110M-116 -132H40" stroke-width="16.7" stroke-opacity=".55"/>
+      <circle cx="0" cy="7" r="60" fill="#efe7d6" stroke-width="20.8"/>
+      <circle cx="0" cy="7" r="17" fill="#141414" stroke="none"/>
+      <g stroke-width="16.7"><rect x="-128" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="103" width="66" height="42" rx="12" fill="none"/><rect x="62" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="178" width="66" height="42" rx="12" fill="none"/><rect x="62" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="253" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="253" width="66" height="42" rx="12" fill="none"/><rect x="62" y="253" width="66" height="42" rx="12" fill="#ff6a3d"/></g>
+    </g>
+  </g></g><g class="f3"><g id="rechner-3" transform="translate(400 500) rotate(0) scale(0.2)">
+    <clipPath id="rechner-3-scr"><rect x="-140" y="-300" width="280" height="210" rx="20"/></clipPath>
+    <rect x="-166" y="-330" width="364" height="700" rx="64" fill="#1c62d6"/>
+    <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-182" y="-350" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="30"/>
+      <rect x="-140" y="-300" width="280" height="210" rx="20" fill="#ffffff" stroke-width="25"/>
+      <path d="M-50 -196L-14 -160L56 -238" fill="none" stroke="#2fbf71" stroke-width="45"/>
+      <circle cx="0" cy="7" r="60" fill="#efe7d6" stroke-width="25"/>
+      <circle cx="0" cy="7" r="17" fill="#141414" stroke="none"/>
+      <g stroke-width="20"><rect x="-128" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="103" width="66" height="42" rx="12" fill="none"/><rect x="62" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="178" width="66" height="42" rx="12" fill="none"/><rect x="62" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="253" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="253" width="66" height="42" rx="12" fill="none"/><rect x="62" y="253" width="66" height="42" rx="12" fill="#ff6a3d"/></g>
+    </g>
+  </g></g>
+  <g class="tw"><path d="M550 118C553.52 136.48 553.52 136.48 572 140C553.52 143.52 553.52 143.52 550 162C546.48 143.52 546.48 143.52 528 140C546.48 136.48 546.48 136.48 550 118Z" fill="#ff6a3d" stroke="#141414" stroke-width="4" stroke-linejoin="round"/></g>
+</svg>

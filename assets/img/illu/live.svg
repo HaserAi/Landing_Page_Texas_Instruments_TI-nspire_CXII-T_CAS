@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="live-t">
+<title id="live-t">Illustration: Der Bildschirm des Rechners gross am Computer, mit Formel-Eingabe und Mauszeiger</title>
+<style>
+  .f1{animation:fl 6s ease-in-out infinite}
+  .f2{animation:fl 7s ease-in-out -2.3s infinite}
+  .f3{animation:fl 6.6s ease-in-out -4.1s infinite}
+  @keyframes fl{50%{transform:translateY(-9px)}}
+  .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:dr 7s ease-in-out infinite}
+  @keyframes dr{0%{stroke-dashoffset:100}30%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .blink{animation:bl 1.2s steps(2,start) infinite}
+  @keyframes bl{50%{opacity:0}}
+  .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+  .tw2{transform-box:fill-box;transform-origin:center;animation:tw 3.8s ease-in-out -1.5s infinite}
+  @keyframes tw{50%{transform:scale(.72) rotate(18deg)}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:pg 2.4s ease-out infinite}
+  @keyframes pg{0%{transform:scale(.4);opacity:.9}80%,100%{transform:scale(1.6);opacity:0}}
+  .glow{animation:gw 2.8s ease-in-out infinite}
+  @keyframes gw{50%{opacity:.55}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.mv{display:none}}
+</style>
+  <g id="flaeche">
+    <clipPath id="clip-flaeche"><rect width="800" height="600" rx="36"/></clipPath>
+    <rect width="800" height="600" rx="36" fill="#2d81ff"/>
+    <path d="M40 0V600M80 0V600M120 0V600M160 0V600M200 0V600M240 0V600M280 0V600M320 0V600M360 0V600M400 0V600M440 0V600M480 0V600M520 0V600M560 0V600M600 0V600M640 0V600M680 0V600M720 0V600M760 0V600M0 40H800M0 80H800M0 120H800M0 160H800M0 200H800M0 240H800M0 280H800M0 320H800M0 360H800M0 400H800M0 440H800M0 480H800M0 520H800M0 560H800" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" fill="none" clip-path="url(#clip-flaeche)"/>
+  </g>
+  <g id="fenster" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="84" y="86" width="560" height="420" rx="20" fill="#1c62d6" stroke="none"/>
+      <rect x="70" y="70" width="560" height="420" rx="20" fill="#ffffff" stroke-width="6"/>
+      <clipPath id="fenster-in"><rect x="70" y="70" width="560" height="420" rx="20"/></clipPath>
+      <g clip-path="url(#fenster-in)">
+        <rect x="70" y="70" width="560" height="44" fill="#efe7d6" stroke="none"/>
+    <rect x="100" y="140" width="500" height="264" rx="12" fill="#fbf8f1" stroke-width="4.5"/>
+    <path d="M120 303.68H580M210 158V386" stroke-width="3" stroke-opacity=".3" fill="none"/>
+    <path class="draw" pathLength="100" d="M130 370C220 370 270 180 350 200S480 374 570 174" fill="none" stroke="#2d81ff" stroke-width="7"/>
+    <circle cx="350" cy="200" r="11" fill="#ff6a3d" stroke-width="4"/>
+    <rect x="100" y="422" width="400" height="50" rx="12" fill="#ffffff" stroke-width="4.5"/>
+    <text x="118" y="454" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#141414" stroke="none">x=(−b+√(b²−4ac))/(2a)<tspan class="blink" fill="#2d81ff">|</tspan></text>
+    <rect x="514" y="422" width="86" height="50" rx="12" fill="#ff6a3d" stroke-width="4.5"/>
+    <text x="557" y="454" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="19" font-weight="700" fill="#141414" stroke="none">⌘↩</text>
+      </g>
+      <path d="M70 114H630" stroke-width="4.5"/>
+      <g stroke-width="3.5"><circle cx="96" cy="92" r="7" fill="#ff6a3d"/><circle cx="120" cy="92" r="7" fill="#fbf8f1"/><circle cx="144" cy="92" r="7" fill="#fbf8f1"/></g>
+      <text x="350" y="98" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#141414" stroke="none">Rechner</text>
+      <rect x="70" y="70" width="560" height="420" rx="20" fill="none" stroke-width="6"/>
+    </g>
+  <g id="klick"><circle class="ping" cx="350" cy="200" r="30" fill="none" stroke="#141414" stroke-width="4"/></g>
+  <g id="zeiger" transform="translate(356 206) scale(1.25)"><path d="M0 0V38L10 29L17 44L25 40.5L18 26H31Z" fill="#ffffff" stroke="#141414" stroke-width="4.5" stroke-linejoin="round"/></g>
+  <g class="f2"><g id="karte-video" stroke="#141414" stroke-linejoin="round">
+    <rect x="526" y="47" width="149" height="44.2" rx="12" fill="#141414" fill-opacity=".22" stroke="none"/>
+    <rect x="520" y="40" width="149" height="44.2" rx="12" fill="#fbf8f1" stroke-width="4.5"/>
+    <circle class="blink" cx="542" cy="62.1" r="6" fill="#ff6a3d" stroke-width="3"/>
+    <text x="556" y="68.22" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="700" stroke="none" fill="#141414"><tspan fill="#2d81ff">REC</tspan> 00:12</text>
+  </g></g>
+  <g class="f1"><g id="rechner-klein" transform="translate(680 430) rotate(12) scale(0.3)">
+    <clipPath id="rechner-klein-scr"><rect x="-140" y="-300" width="280" height="210" rx="20"/></clipPath>
+    <rect x="-166" y="-330" width="364" height="700" rx="64" fill="#1c62d6"/>
+    <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-182" y="-350" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="20"/>
+      <rect x="-140" y="-300" width="280" height="210" rx="20" fill="#ffffff" stroke-width="16.7"/>
+      <path d="M-124 -150H124M-90 -286V-104" stroke-width="8.3" stroke-opacity=".3" fill="none"/>
+      <path class="" pathLength="100" d="M-118 -118C-72 -118 -52 -252 0 -232S72 -126 118 -268" fill="none" stroke-width="15"/>
+      <circle cx="0" cy="-232" r="13" fill="#ff6a3d" stroke-width="10"/>
+      <circle cx="0" cy="7" r="60" fill="#efe7d6" stroke-width="16.7"/>
+      <circle cx="0" cy="7" r="17" fill="#141414" stroke="none"/>
+      <g stroke-width="13.3"><rect x="-128" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="103" width="66" height="42" rx="12" fill="none"/><rect x="62" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="178" width="66" height="42" rx="12" fill="none"/><rect x="62" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="253" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="253" width="66" height="42" rx="12" fill="none"/><rect x="62" y="253" width="66" height="42" rx="12" fill="#ff6a3d"/></g>
+    </g>
+  </g></g>
+</svg>

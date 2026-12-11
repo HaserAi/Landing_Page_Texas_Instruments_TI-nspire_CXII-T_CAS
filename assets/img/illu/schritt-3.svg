@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-labelledby="schritt3-t">
+<title id="schritt3-t">Symbol: Loslegen</title>
+<style>
+  .f1{animation:fl 6s ease-in-out infinite}
+  .f2{animation:fl 7s ease-in-out -2.3s infinite}
+  .f3{animation:fl 6.6s ease-in-out -4.1s infinite}
+  @keyframes fl{50%{transform:translateY(-9px)}}
+  .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:dr 7s ease-in-out infinite}
+  @keyframes dr{0%{stroke-dashoffset:100}30%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .blink{animation:bl 1.2s steps(2,start) infinite}
+  @keyframes bl{50%{opacity:0}}
+  .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+  .tw2{transform-box:fill-box;transform-origin:center;animation:tw 3.8s ease-in-out -1.5s infinite}
+  @keyframes tw{50%{transform:scale(.72) rotate(18deg)}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:pg 2.4s ease-out infinite}
+  @keyframes pg{0%{transform:scale(.4);opacity:.9}80%,100%{transform:scale(1.6);opacity:0}}
+  .glow{animation:gw 2.8s ease-in-out infinite}
+  @keyframes gw{50%{opacity:.55}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.mv{display:none}}
+</style>
+  <g id="flaeche">
+    <clipPath id="clip-flaeche"><rect width="300" height="300" rx="28"/></clipPath>
+    <rect width="300" height="300" rx="28" fill="#efe7d6"/>
+    <path d="M30 0V300M60 0V300M90 0V300M120 0V300M150 0V300M180 0V300M210 0V300M240 0V300M270 0V300M0 30H300M0 60H300M0 90H300M0 120H300M0 150H300M0 180H300M0 210H300M0 240H300M0 270H300" stroke="#141414" stroke-opacity="0.07" stroke-width="2" fill="none" clip-path="url(#clip-flaeche)"/>
+  </g>
+  <g stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="150" cy="150" r="86" fill="#2d81ff" stroke-width="7"/>
+    <path class="draw" pathLength="100" d="M108 152L138 182L196 120" fill="none" stroke="#ffffff" stroke-width="16"/>
+  </g>
+  <g class="tw"><path d="M232 50C235.2 66.8 235.2 66.8 252 70C235.2 73.2 235.2 73.2 232 90C228.8 73.2 228.8 73.2 212 70C228.8 66.8 228.8 66.8 232 50Z" fill="#ff6a3d" stroke="#141414" stroke-width="4" stroke-linejoin="round"/></g><g class="tw2"><path d="M66 220C67.92 230.08 67.92 230.08 78 232C67.92 233.92 67.92 233.92 66 244C64.08 233.92 64.08 233.92 54 232C64.08 230.08 64.08 230.08 66 220Z" fill="#fbf8f1" stroke="#141414" stroke-width="4" stroke-linejoin="round"/></g>
+</svg>

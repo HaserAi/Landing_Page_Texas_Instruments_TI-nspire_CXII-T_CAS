@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" width="1100" height="760" role="img" aria-labelledby="ki-app-t">
+<title id="ki-app-t">Illustration: Die KI-Leiste von Cal-Nspire. Ein Auftrag mit PDF, die Antwort enthält ein fertiges Dokument zum Speichern oder für den Rechner</title>
+<style>
+  .f1{animation:fl 6s ease-in-out infinite}
+  .f2{animation:fl 7s ease-in-out -2.3s infinite}
+  .f3{animation:fl 6.6s ease-in-out -4.1s infinite}
+  @keyframes fl{50%{transform:translateY(-9px)}}
+  .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:dr 7s ease-in-out infinite}
+  @keyframes dr{0%{stroke-dashoffset:100}30%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+  .blink{animation:bl 1.2s steps(2,start) infinite}
+  @keyframes bl{50%{opacity:0}}
+  .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+  .tw2{transform-box:fill-box;transform-origin:center;animation:tw 3.8s ease-in-out -1.5s infinite}
+  @keyframes tw{50%{transform:scale(.72) rotate(18deg)}}
+  .ping{transform-box:fill-box;transform-origin:center;animation:pg 2.4s ease-out infinite}
+  @keyframes pg{0%{transform:scale(.4);opacity:.9}80%,100%{transform:scale(1.6);opacity:0}}
+  .glow{animation:gw 2.8s ease-in-out infinite}
+  @keyframes gw{50%{opacity:.55}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.mv{display:none}}
+</style>
+  <g id="flaeche">
+    <clipPath id="clip-flaeche"><rect width="1100" height="760" rx="36"/></clipPath>
+    <rect width="1100" height="760" rx="36" fill="#2d81ff"/>
+    <path d="M40 0V760M80 0V760M120 0V760M160 0V760M200 0V760M240 0V760M280 0V760M320 0V760M360 0V760M400 0V760M440 0V760M480 0V760M520 0V760M560 0V760M600 0V760M640 0V760M680 0V760M720 0V760M760 0V760M800 0V760M840 0V760M880 0V760M920 0V760M960 0V760M1000 0V760M1040 0V760M1080 0V760M0 40H1100M0 80H1100M0 120H1100M0 160H1100M0 200H1100M0 240H1100M0 280H1100M0 320H1100M0 360H1100M0 400H1100M0 440H1100M0 480H1100M0 520H1100M0 560H1100M0 600H1100M0 640H1100M0 680H1100M0 720H1100" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" fill="none" clip-path="url(#clip-flaeche)"/>
+  </g>
+  <g id="fenster" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="54" y="66" width="900" height="600" rx="20" fill="#1c62d6" stroke="none"/>
+      <rect x="40" y="50" width="900" height="600" rx="20" fill="#ffffff" stroke-width="6"/>
+      <clipPath id="fenster-in"><rect x="40" y="50" width="900" height="600" rx="20"/></clipPath>
+      <g clip-path="url(#fenster-in)">
+        <rect x="40" y="50" width="900" height="44" fill="#efe7d6" stroke="none"/>
+        <rect x="40" y="94" width="243" height="556" fill="#dce9ff" stroke="none"/>
+    <path d="M283 94V650" stroke-width="3.5"/><rect x="54" y="115" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M76 121H209.7" stroke-width="5" stroke-opacity=".45"/><rect x="54" y="145" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M76 151H181.05" stroke-width="5" stroke-opacity=".45"/><rect x="54" y="175" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M76 181H228.8" stroke-width="5" stroke-opacity=".45"/><rect x="54" y="205" width="12" height="12" rx="3" fill="#ff6a3d" stroke="none"/>
+      <path d="M76 211H171.5" stroke-width="5" stroke-opacity=".45"/><rect x="54" y="235" width="12" height="12" rx="3" fill="#2d81ff" stroke="none"/>
+      <path d="M76 241H200.15" stroke-width="5" stroke-opacity=".45"/><path d="M299 115Q299 112 302 112H312L319 119V135Q319 138 316 138H302Q299 138 299 135Z" fill="#ffffff" stroke-width="3"/><path d="M331 125H535.8" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M615 125H645" stroke-width="5" stroke-opacity=".2"/><rect x="291" y="142" width="362" height="34" rx="8" fill="#2d81ff" fill-opacity=".16" stroke="none"/><path d="M299 151Q299 148 302 148H312L319 155V171Q319 174 316 174H302Q299 174 299 171Z" fill="#ff6a3d" stroke-width="3"/><path d="M331 161H484.6" stroke-width="5" stroke-opacity="0.75"/>
+       <path d="M615 161H645" stroke-width="5" stroke-opacity=".2"/><path d="M299 187Q299 184 302 184H312L319 191V207Q319 210 316 210H302Q299 210 299 207Z" fill="#ffffff" stroke-width="3"/><path d="M331 197H561.4" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M615 197H645" stroke-width="5" stroke-opacity=".2"/><path d="M299 223Q299 220 302 220H312L319 227V243Q319 246 316 246H302Q299 246 299 243Z" fill="#ffffff" stroke-width="3"/><path d="M331 233H459" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M615 233H645" stroke-width="5" stroke-opacity=".2"/><path d="M299 259Q299 256 302 256H312L319 263V279Q319 282 316 282H302Q299 282 299 279Z" fill="#ffffff" stroke-width="3"/><path d="M331 269H510.2" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M615 269H645" stroke-width="5" stroke-opacity=".2"/><path d="M299 295Q299 292 302 292H312L319 299V315Q319 318 316 318H302Q299 318 299 315Z" fill="#ffffff" stroke-width="3"/><path d="M331 305H497.4" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M615 305H645" stroke-width="5" stroke-opacity=".2"/><path d="M299 331Q299 328 302 328H312L319 335V351Q319 354 316 354H302Q299 354 299 351Z" fill="#ffffff" stroke-width="3"/><path d="M331 341H535.8" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M615 341H645" stroke-width="5" stroke-opacity=".2"/><path d="M299 367Q299 364 302 364H312L319 371V387Q319 390 316 390H302Q299 390 299 387Z" fill="#ffffff" stroke-width="3"/><path d="M331 377H484.6" stroke-width="5" stroke-opacity="0.35"/>
+       <path d="M615 377H645" stroke-width="5" stroke-opacity=".2"/><rect x="510" y="94" width="430" height="556" fill="#fbf8f1" stroke="none"/>
+    <path d="M510 94V650" stroke-width="4.5"/><rect x="534" y="114" width="382" height="40" rx="10" fill="#ffffff" stroke-width="3.5"/><rect x="538" y="118" width="119.33333333333333" height="32" rx="8" fill="#2d81ff" stroke="none"/><text x="597.6666666666666" y="140" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#ffffff" stroke="none">Claude</text><text x="725" y="140" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#141414" stroke="none">ChatGPT</text><text x="852.3333333333333" y="140" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#141414" stroke="none">Gemini</text><rect x="620" y="178" width="296" height="92" rx="16" fill="#2d81ff" stroke-width="4"/>
+    <text font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#ffffff" stroke="none"><tspan x="638" y="210">Fasse Kapitel 3 als</tspan><tspan x="638" y="232">Notes zusammen.</tspan></text>
+    <rect x="636" y="242" width="138" height="20" rx="6" fill="#ffffff" fill-opacity=".9" stroke="none"/>
+    <text x="646" y="257" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#2d81ff" stroke="none">📎 Kapitel3.pdf</text><rect x="534" y="294" width="370" height="196" rx="16" fill="#ffffff" stroke-width="4"/>
+    <path d="M556 324H850M556 348H790" stroke-width="6" stroke-opacity=".35"/>
+    <rect x="550" y="372" width="338" height="102" rx="12" fill="#efe7d6" stroke-width="4"/>
+    <path d="M568 391Q568 388 571 388H581L588 395V411Q588 414 585 414H571Q568 414 568 411Z" fill="#ff6a3d" stroke-width="3.5"/>
+    <text x="602" y="400" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="800" fill="#141414" stroke="none">Vektoren.tns</text>
+    <text x="602" y="419" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#141414" fill-opacity=".6" stroke="none">4 Notes-Seiten</text>
+    <rect x="566" y="432" width="104" height="30" rx="8" fill="#ffffff" stroke-width="3.5"/>
+    <text x="618" y="452" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#141414" stroke="none">Speichern</text>
+    <g class="glow"><rect x="680" y="432" width="192" height="30" rx="8" fill="#ff6a3d" stroke-width="3.5"/></g>
+    <text x="776" y="452" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="800" fill="#141414" stroke="none">Auf den Rechner</text><rect x="534" y="586" width="382" height="44" rx="12" fill="#ffffff" stroke-width="4"/>
+    <text x="552" y="614" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#141414" fill-opacity=".45" stroke="none">Python-Programm für …<tspan class="blink" fill="#2d81ff" fill-opacity="1">|</tspan></text>
+    <circle cx="894" cy="608" r="14" fill="#2d81ff" stroke-width="3.5"/>
+    <path d="M894 615V601M888 607L894 601L900 607" stroke="#ffffff" stroke-width="3" fill="none"/>
+      </g>
+      <path d="M40 94H940" stroke-width="4.5"/>
+      <g stroke-width="3.5"><circle cx="66" cy="72" r="7" fill="#ff6a3d"/><circle cx="90" cy="72" r="7" fill="#fbf8f1"/><circle cx="114" cy="72" r="7" fill="#fbf8f1"/></g>
+      <text x="490" y="78" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#141414" stroke="none">Cal-Nspire</text>
+      <rect x="40" y="50" width="900" height="600" rx="20" fill="none" stroke-width="6"/>
+    </g>
+  <g class="tw"><path d="M610 182C613.2 198.8 613.2 198.8 630 202C613.2 205.2 613.2 205.2 610 222C606.8 205.2 606.8 205.2 590 202C606.8 198.8 606.8 198.8 610 182Z" fill="#ff6a3d" stroke="#141414" stroke-width="4" stroke-linejoin="round"/></g>
+  <g class="mv"><g><g id="flug" stroke="#141414" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-36 -36Q-36 -46 -26 -46H14L36 -24V36Q36 46 26 46H-26Q-36 46 -36 36Z" transform="translate(8 9)" fill="#1c62d6" stroke="none"/>
+    <path d="M-36 -36Q-36 -46 -26 -46H14L36 -24V36Q36 46 26 46H-26Q-36 46 -36 36Z" fill="#ffffff" stroke-width="5"/>
+    <path d="M14 -46V-30Q14 -24 20 -24H36" fill="#efe7d6" stroke-width="5"/>
+    <path d="M-20 -12H2M-20 3H8M-20 18H14" stroke-width="3.5" stroke-opacity=".5" fill="none"/>
+  </g>
+    <animateMotion dur="3.8s" repeatCount="indefinite" path="M880 444C980 444 990 524 980 594" calcMode="spline" keyTimes="0;1" keyPoints="0;1" keySplines=".45 0 .35 1"/>
+    <animate attributeName="opacity" dur="3.8s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;.1;.25;.8;1"/></g></g>
+  <g class="f1"><g id="rechner" transform="translate(980 570) rotate(10) scale(0.4)">
+    <clipPath id="rechner-scr"><rect x="-140" y="-300" width="280" height="210" rx="20"/></clipPath>
+    <rect x="-166" y="-330" width="364" height="700" rx="64" fill="#1c62d6"/>
+    <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-182" y="-350" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="15"/>
+      <rect x="-140" y="-300" width="280" height="210" rx="20" fill="#ffffff" stroke-width="12.5"/>
+      <rect x="-140" y="-300" width="280" height="40" rx="0" fill="#dce9ff" stroke="none" clip-path="url(#rechner-scr)"/>
+      <path d="M-140 -260H140" stroke-width="7.5"/>
+      <path d="M-116 -280H-20" stroke-width="12.5" stroke="#2d81ff"/>
+      <path d="M-116 -228H96M-116 -196H70M-116 -164H110M-116 -132H40" stroke-width="10" stroke-opacity=".55"/>
+      <circle cx="0" cy="7" r="60" fill="#efe7d6" stroke-width="12.5"/>
+      <circle cx="0" cy="7" r="17" fill="#141414" stroke="none"/>
+      <g stroke-width="10"><rect x="-128" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="103" width="66" height="42" rx="12" fill="none"/><rect x="62" y="103" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="178" width="66" height="42" rx="12" fill="none"/><rect x="62" y="178" width="66" height="42" rx="12" fill="none"/><rect x="-128" y="253" width="66" height="42" rx="12" fill="none"/><rect x="-33" y="253" width="66" height="42" rx="12" fill="none"/><rect x="62" y="253" width="66" height="42" rx="12" fill="#ff6a3d"/></g>
+    </g>
+  </g></g>
+</svg>
