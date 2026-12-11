@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cal-Nspire – Konzepte Logo & Einstellungen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;620;700&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121316;--ink:#f2f1ee;--mut:#9a9aa0;--line:#2a2c31;--acc:#2d81ff;--cream:#efe7d6;--k:#141414;--or:#ff6a3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:56px 32px 96px}
+.eb{font:500 11px/1 "Geist Mono",monospace;letter-spacing:1.32px;text-transform:uppercase;color:var(--mut)}
+h1,h2,h3{font-family:Archivo,sans-serif;font-weight:620;letter-spacing:-.02em;margin:0}
+h1{font-size:56px;line-height:1;margin:14px 0 12px}
+h2{font-size:32px;margin:10px 0 8px}
+h3{font-size:20px}
+p{color:var(--mut);max-width:720px;margin:6px 0}
+section{border-top:1px solid var(--line);padding:48px 0}
+.names{display:grid;grid-template-columns:2fr 1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+.names>div{background:var(--bg);padding:26px}
+.wm{font:700 40px/1 Archivo,sans-serif;letter-spacing:-.035em;display:flex;align-items:center;gap:14px}
+.wm.sm{font-size:28px}
+.mono{font:500 12px/1 "Geist Mono",monospace;letter-spacing:1.32px;text-transform:uppercase;color:var(--ink);margin-top:14px}
+.tag{display:inline-block;font:500 10px/1 "Geist Mono",monospace;letter-spacing:1.2px;text-transform:uppercase;padding:6px 8px;border:1px solid var(--acc);color:var(--acc);margin-bottom:14px}
+.tag.g{border-color:var(--line);color:var(--mut)}
+.icons{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+.ic{background:var(--bg);padding:26px}
+.ic .big{width:100%;max-width:300px;display:block;margin:6px auto 18px}
+.sizes{display:flex;align-items:flex-end;gap:18px;padding:14px;background:#1b1c20;margin-bottom:8px}
+.sizes.light{background:#ecebe8}
+.sizes span{font:400 10px "Geist Mono",monospace;color:var(--mut);display:block;text-align:center;margin-top:6px}
+.ic ul{margin:12px 0 0;padding-left:18px;color:var(--mut)}
+.rec{outline:2px solid var(--acc);outline-offset:-2px}
+.split{display:grid;grid-template-columns:1fr 1.4fr;gap:32px;margin-top:24px;align-items:start}
+/* Werkzeugleiste wie in der App */
+.tbar{display:flex;align-items:center;gap:10px;height:52px;padding:0 12px;background:#202125;border:1px solid var(--line);border-radius:12px}
+.cap{display:flex;background:#2c2d32;border-radius:9px;padding:2px}
+.tb{width:34px;height:30px;border:0;background:none;border-radius:7px;display:grid;place-items:center;color:#d9d9de}
+.tb svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tb.on{background:#3a3b41;color:#fff}
+.sp{flex:1}
+.tip{white-space:nowrap;font:500 11px Inter;background:#000;color:#fff;padding:5px 8px;border-radius:6px;margin-left:-4px}
+.glyphs{display:flex;gap:28px;align-items:center;margin-top:20px}
+.glyphs svg{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-linejoin:round}
+/* Einstellungsfenster */
+.win{background:#1d1e22;border:1px solid #33353b;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.win .title{height:38px;display:flex;align-items:center;gap:8px;padding:0 14px;border-bottom:1px solid #2b2d32;font:600 13px Inter;color:#cfcfd4}
+.dot{width:12px;height:12px;border-radius:50%;background:#ff5f57}.dot:nth-child(2){background:#febc2e}.dot:nth-child(3){background:#28c840}
+.win .title b{flex:1;text-align:center;margin-right:52px;font-weight:600}
+.win .body{display:grid;grid-template-columns:180px 1fr;min-height:390px}
+.side{background:#18191c;padding:12px 8px;border-right:1px solid #2b2d32}
+.side div{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:7px;font-size:13px;color:#cfcfd4}
+.side div.act{background:var(--acc);color:#fff}
+.side svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pane{padding:22px 26px}
+.pane h4{margin:0 0 14px;font:600 16px Inter;color:#f2f2f4}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #2b2d32;font-size:13px;color:#e6e6ea}
+.row small{display:block;color:#8d8e95;font-size:12px;margin-top:2px}
+.btn{font:500 12px Inter;background:#34363c;color:#fff;border:0;border-radius:7px;padding:7px 12px;white-space:nowrap}
+.btn.p{background:var(--acc)}
+.sw{width:38px;height:22px;border-radius:11px;background:#30d158;position:relative;flex:none}
+.sw:after{content:"";position:absolute;right:2px;top:2px;width:18px;height:18px;border-radius:50%;background:#fff}
+.bar{height:6px;background:#34363c;border-radius:3px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;width:62%;background:var(--acc)}
+.ok{color:#30d158}
+.note{font-size:12px;color:#8d8e95;margin-top:14px}
+@media(max-width:900px){.names,.icons,.split{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eb">Konzept · Stand 11.12.2026 · Entwurf, nicht final</div>
+  <h1>Cal-Nspire</h1>
+  <p>Name, App-Icon und Einstellungen für Version 1.8.0. Die Icons sind Skizzen im Stil der Artcraft-App-Icons: eine kräftige Fläche, ein einzelner Gegenstand mit dicker schwarzer Kontur, cremefarbene Füllung, ein Farbakzent. Der ausführliche Plan steht in <code>branding/PLAN.md</code>.</p>
+
+  <!-- ===================== NAME ===================== -->
+  <section>
+    <div class="eb">01 / Name</div>
+    <h2>Wie die App heisst</h2>
+    <div class="names">
+      <div>
+        <span class="tag">Empfehlung</span>
+        <div class="wm"><svg width="40" height="40" viewBox="0 0 1024 1024"><use href="#sig"/></svg>Cal-Nspire</div>
+        <div class="mono">CAL-NSPIRE · cal-nspire.swiss-ki.com</div>
+        <p>Gleich wie die Domain, kurz, sagt Rechner und Gerät. „Nspire“ ist eine TI-Marke: Der Hinweis „nicht mit Texas Instruments verbunden“ bleibt überall stehen.</p>
+      </div>
+      <div>
+        <span class="tag g">Alternative</span>
+        <div class="wm sm">CalcBridge</div>
+        <div class="mono">CALCBRIDGE</div>
+        <p>Brücke Rechner ⇄ Computer, ohne Markennamen.</p>
+      </div>
+      <div>
+        <span class="tag g">Alternative</span>
+        <div class="wm sm">Cal-Link</div>
+        <div class="mono">CAL-LINK</div>
+        <p>Gleiches Muster wie Cal-Nspire, ohne Marke.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ICONS ===================== -->
+  <section>
+    <div class="eb">02 / App-Icon</div>
+    <h2>Drei Richtungen</h2>
+    <p>Jede Richtung ist gross und in den echten Grössen gezeigt: Dock (64), Taskleiste/Finder (32) und Liste/Tab (16), auf dunklem und hellem Hintergrund. Ab 32 px wird eine vereinfachte Zeichnung ohne Tasten verwendet.</p>
+    <div class="icons">
+      <div class="ic rec">
+        <span class="tag">A · Empfehlung</span>
+        <h3>Blueprint-Rechner</h3>
+        <svg class="big" viewBox="0 0 1024 1024"><use href="#iconA"/></svg>
+        <div class="sizes"><div><svg width="64" height="64" viewBox="0 0 1024 1024"><use href="#iconA"/></svg><span>64</span></div><div><svg width="32" height="32" viewBox="0 0 1024 1024"><use href="#iconAs"/></svg><span>32</span></div><div><svg width="16" height="16" viewBox="0 0 1024 1024"><use href="#iconAs"/></svg><span>16</span></div></div>
+        <div class="sizes light"><div><svg width="64" height="64" viewBox="0 0 1024 1024"><use href="#iconA"/></svg></div><div><svg width="32" height="32" viewBox="0 0 1024 1024"><use href="#iconAs"/></svg></div><div><svg width="16" height="16" viewBox="0 0 1024 1024"><use href="#iconAs"/></svg></div></div>
+        <ul><li>Am nächsten am Artcraft-Stil (vgl. CadCraft)</li><li>Sofort als Rechner erkennbar</li><li>Schnittpunkt als oranger Akzent</li></ul>
+      </div>
+      <div class="ic">
+        <span class="tag g">B</span>
+        <h3>Rechner + Computer</h3>
+        <svg class="big" viewBox="0 0 1024 1024"><use href="#iconB"/></svg>
+        <div class="sizes"><div><svg width="64" height="64" viewBox="0 0 1024 1024"><use href="#iconB"/></svg><span>64</span></div><div><svg width="32" height="32" viewBox="0 0 1024 1024"><use href="#iconB"/></svg><span>32</span></div><div><svg width="16" height="16" viewBox="0 0 1024 1024"><use href="#iconB"/></svg><span>16</span></div></div>
+        <div class="sizes light"><div><svg width="64" height="64" viewBox="0 0 1024 1024"><use href="#iconB"/></svg></div><div><svg width="32" height="32" viewBox="0 0 1024 1024"><use href="#iconB"/></svg></div><div><svg width="16" height="16" viewBox="0 0 1024 1024"><use href="#iconB"/></svg></div></div>
+        <ul><li>Erzählt, was die App macht</li><li>Klein zu viele Teile</li></ul>
+      </div>
+      <div class="ic">
+        <span class="tag g">C · Signet</span>
+        <h3>Graph-Signet</h3>
+        <svg class="big" viewBox="0 0 1024 1024"><use href="#iconC"/></svg>
+        <div class="sizes"><div><svg width="64" height="64" viewBox="0 0 1024 1024"><use href="#iconC"/></svg><span>64</span></div><div><svg width="32" height="32" viewBox="0 0 1024 1024"><use href="#iconC"/></svg><span>32</span></div><div><svg width="16" height="16" viewBox="0 0 1024 1024"><use href="#iconC"/></svg><span>16</span></div></div>
+        <div class="sizes light"><div><svg width="64" height="64" viewBox="0 0 1024 1024"><use href="#iconC"/></svg></div><div><svg width="32" height="32" viewBox="0 0 1024 1024"><use href="#iconC"/></svg></div><div><svg width="16" height="16" viewBox="0 0 1024 1024"><use href="#iconC"/></svg></div></div>
+        <ul><li>Am klarsten in 16 px</li><li>Gut als Website-Logo und Favicon</li><li>Weniger „Rechner“</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EINSTELLUNGEN ===================== -->
+  <section>
+    <div class="eb">03 / Einstellungen</div>
+    <h2>Zahnrad und Einstellungsfenster</h2>
+    <p>Das Zahnrad sitzt rechts in der Werkzeugleiste, im gleichen Strichstil wie die vorhandenen Symbole. Kurzbefehl ⌘ , (macOS) bzw. Strg + , (Windows).</p>
+    <div class="split">
+      <div>
+        <div class="tbar">
+          <div class="cap"><button class="tb"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="tb"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>
+          <div class="cap"><button class="tb"><svg viewBox="0 0 24 24"><path d="M12 3.5v11M7.5 10l4.5 4.5L16.5 10M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg></button><button class="tb"><svg viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg></button></div>
+          <div class="sp"></div>
+          <div class="cap"><button class="tb"><svg viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.2-5.1M18.5 3.8v4h-4"/></svg></button><button class="tb on"><svg viewBox="0 0 24 24"><use href="#gear"/></svg></button></div>
+          <span class="tip">Einstellungen ⌘ ,</span>
+        </div>
+        <div class="glyphs">
+          <svg width="48" height="48" viewBox="0 0 24 24" stroke-width="1.6"><use href="#gear"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" stroke-width="1.6"><use href="#gear"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" stroke-width="1.8"><use href="#gear"/></svg>
+          <svg width="48" height="48" viewBox="0 0 24 24" stroke-width="1.6"><use href="#gearUpd"/></svg>
+        </div>
+        <p class="note">Rechts: Variante mit Punkt, wenn ein Update bereitsteht. Das Zahnrad zeigt dann einen blauen Punkt, ein Klick öffnet direkt den Bereich „Updates“.</p>
+        <p class="note">Menü: macOS „Cal-Nspire → Einstellungen …“, Windows „Datei → Einstellungen …“.</p>
+      </div>
+      <div class="win">
+        <div class="title"><span class="dot"></span><span class="dot"></span><span class="dot"></span><b>Einstellungen</b></div>
+        <div class="body">
+          <div class="side">
+            <div><svg viewBox="0 0 24 24"><use href="#gear"/></svg>Allgemein</div>
+            <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>Darstellung</div>
+            <div><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><rect x="8.5" y="5" width="7" height="5" rx="1"/><circle cx="12" cy="14" r="1.6"/></svg>Rechner</div>
+            <div><svg viewBox="0 0 24 24"><path d="M3 7.5A2 2 0 0 1 5 5.5h4l2 2h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="2"/></svg>Geteilt</div>
+            <div class="act"><svg viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.2-5.1M18.5 3.8v4h-4M12 8.5v4l2.5 1.5"/></svg>Updates</div>
+          </div>
+          <div class="pane">
+            <h4>Updates</h4>
+            <div class="row"><div>Installiert: Cal-Nspire 1.8.0<small>Zuletzt gesucht: heute, 21:14</small></div><button class="btn p">Jetzt nach Updates suchen</button></div>
+            <div class="row"><div>Updates automatisch laden und installieren<small>Sucht alle 4 Stunden. Installiert wird beim Beenden der App.</small></div><span class="sw"></span></div>
+            <div class="row" style="display:block"><div style="display:flex;justify-content:space-between"><span>Version 1.8.1 wird geladen …</span><span>62 %</span></div><div class="bar"><i></i></div><small style="color:#8d8e95">Die Datei wird nach dem Laden mit SHA-256 geprüft.</small></div>
+            <div class="row"><div>Was ist neu?<small>Änderungen aller Versionen</small></div><button class="btn">Öffnen</button></div>
+            <p class="note"><span class="ok">●</span> Updates kommen von GitHub (HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== Zeichnungen ===================== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse" x="100" y="100"><path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="4"/></pattern>
+    <pattern id="gridD" width="64" height="64" patternUnits="userSpaceOnUse" x="100" y="100"><path d="M64 0H0V64" fill="none" stroke="#2d81ff" stroke-opacity=".22" stroke-width="4"/></pattern>
+    <clipPath id="sq"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+
+    <!-- A: Blueprint-Rechner -->
+    <g id="iconA">
+      <rect x="100" y="100" width="824" height="824" rx="185" fill="#2d81ff"/>
+      <rect x="100" y="100" width="824" height="824" fill="url(#grid)" clip-path="url(#sq)"/>
+      <g transform="rotate(-10 512 525)" stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="330" y="175" width="364" height="700" rx="64" fill="#efe7d6" stroke-width="26"/>
+        <rect x="372" y="225" width="280" height="210" rx="20" fill="#fff" stroke-width="20"/>
+        <path d="M388 355H636M418 245V415" stroke-width="7" stroke-opacity=".35" fill="none"/>
+        <path d="M392 405C440 405 460 270 512 290S585 400 632 255" fill="none" stroke-width="16"/>
+        <circle cx="512" cy="290" r="22" fill="#ff6a3d" stroke-width="9"/>
+        <circle cx="512" cy="532" r="60" fill="#efe7d6" stroke-width="20"/>
+        <circle cx="512" cy="532" r="17" fill="#141414" stroke="none"/>
+        <g fill="none" stroke-width="16">
+          <rect x="384" y="628" width="66" height="42" rx="12"/><rect x="479" y="628" width="66" height="42" rx="12"/><rect x="574" y="628" width="66" height="42" rx="12"/>
+          <rect x="384" y="703" width="66" height="42" rx="12"/><rect x="479" y="703" width="66" height="42" rx="12"/><rect x="574" y="703" width="66" height="42" rx="12"/>
+          <rect x="384" y="778" width="66" height="42" rx="12"/><rect x="479" y="778" width="66" height="42" rx="12"/><rect x="574" y="778" width="66" height="42" rx="12" fill="#ff6a3d"/>
+        </g>
+      </g>
+    </g>
+    <!-- A klein: ohne Raster und Tasten, dickere Linien -->
+    <g id="iconAs">
+      <rect x="100" y="100" width="824" height="824" rx="185" fill="#2d81ff"/>
+      <g transform="rotate(-10 512 512)" stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="300" y="160" width="424" height="704" rx="80" fill="#efe7d6" stroke-width="56"/>
+        <rect x="362" y="232" width="300" height="250" rx="28" fill="#fff" stroke-width="40"/>
+        <path d="M400 440C450 440 470 290 520 310S600 420 625 285" fill="none" stroke-width="44"/>
+        <circle cx="512" cy="660" r="78" fill="#ff6a3d" stroke-width="44"/>
+      </g>
+    </g>
+
+    <!-- B: Rechner + Computer -->
+    <g id="iconB">
+      <rect x="100" y="100" width="824" height="824" rx="185" fill="#ff6a3d"/>
+      <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="160" y="230" width="560" height="430" rx="40" fill="#efe7d6" stroke-width="26"/>
+        <path d="M160 310H720" stroke-width="20" fill="none"/>
+        <circle cx="210" cy="270" r="13" fill="#141414" stroke="none"/><circle cx="252" cy="270" r="13" fill="#141414" stroke="none"/><circle cx="294" cy="270" r="13" fill="#141414" stroke="none"/>
+        <path d="M215 420H380M215 480H340M215 540H390" stroke-width="18" fill="none"/>
+        <path d="M790 380C860 330 840 210 740 200" fill="none" stroke-width="20"/>
+        <rect x="690" y="172" width="60" height="56" rx="8" fill="#2d81ff" stroke-width="16"/>
+        <g transform="rotate(8 680 610)">
+          <rect x="545" y="380" width="270" height="470" rx="52" fill="#efe7d6" stroke-width="26"/>
+          <rect x="580" y="420" width="200" height="150" rx="16" fill="#fff" stroke-width="18"/>
+          <path d="M595 548C630 548 645 455 680 468S740 545 765 445" fill="none" stroke-width="14"/>
+          <circle cx="680" cy="468" r="14" fill="#2d81ff" stroke-width="8"/>
+          <circle cx="680" cy="640" r="40" fill="none" stroke-width="16"/>
+          <path d="M595 720H635M660 720H700M725 720H765M595 780H635M660 780H700M725 780H765" stroke-width="22" fill="none"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- C: Graph-Signet -->
+    <g id="iconC">
+      <rect x="100" y="100" width="824" height="824" rx="185" fill="#121316"/>
+      <rect x="100" y="100" width="824" height="824" fill="url(#gridD)" clip-path="url(#sq)"/>
+      <rect x="215" y="255" width="594" height="514" rx="56" fill="#efe7d6"/>
+      <path d="M180 300V220H260M764 220H844V300M844 724V804H764M260 804H180V724" fill="none" stroke="#2d81ff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+      <g stroke="#141414" stroke-linecap="round" fill="none">
+        <path d="M250 560H774M330 290V735" stroke-width="10" stroke-opacity=".35"/>
+        <path d="M268 700C380 700 420 380 512 420S650 640 756 320" stroke-width="34"/>
+      </g>
+      <circle cx="512" cy="420" r="44" fill="#2d81ff" stroke="#141414" stroke-width="16"/>
+    </g>
+    <!-- Signet ohne Fläche, für Wortmarke und Favicon -->
+    <g id="sig">
+      <rect x="60" y="60" width="904" height="904" rx="200" fill="#efe7d6"/>
+      <g stroke="#141414" stroke-linecap="round" fill="none"><path d="M190 770C350 770 400 330 520 390S740 700 834 240" stroke-width="84"/></g>
+      <circle cx="520" cy="390" r="92" fill="#2d81ff" stroke="#141414" stroke-width="38"/>
+    </g>
+
+    <!-- Zahnrad im Stil der Werkzeugleiste (24er-Raster), Pfad wird unten erzeugt -->
+    <g id="gear"><path id="gearPath" d=""/><circle cx="12" cy="12" r="3"/></g>
+    <g id="gearUpd"><path id="gearPath2" d=""/><circle cx="12" cy="12" r="3"/><circle cx="19.5" cy="4.5" r="3" fill="#2d81ff" stroke="#121316" stroke-width="1.4"/></g>
+  </defs>
+</svg>
+<script>
+// Zahnrad: 8 Zähne, Aussenradius 9.6, Innenradius 7.4, runde Übergänge über das stroke-linejoin
+(function(){
+  const n=8, ro=9.6, ri=7.4, c=12, tooth=0.42, pts=[];
+  for(let i=0;i<n;i++){
+    const a=i*2*Math.PI/n, h=tooth*Math.PI/n, s=(Math.PI/n)-h;
+    const ang=[a-h-s*.45, a-h*.72, a+h*.72, a+h+s*.45];
+    const rad=[ri, ro, ro, ri];
+    ang.forEach((t,k)=>pts.push([c+rad[k]*Math.cos(t), c+rad[k]*Math.sin(t)]));
+  }
+  const d='M'+pts.map(p=>p.map(v=>v.toFixed(2)).join(' ')).join('L')+'Z';
+  document.getElementById('gearPath').setAttribute('d',d);
+  document.getElementById('gearPath2').setAttribute('d',d);
+})();
+</script>
+</body>
+</html>

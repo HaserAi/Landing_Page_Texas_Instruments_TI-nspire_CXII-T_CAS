@@ -65,3 +65,7 @@ Sprache: Deutsch (Schweiz/Deutschland). Englisch später als zweite Sprache.
 - [ ] Rechtliches: Impressum/Datenschutz, Markenhinweis Texas Instruments (Entwurf im Footer)
 - [ ] Optional: zweites Produkt „BMS Exam Toolkit“ (.tns) als eigener Download-Bereich
 - [ ] Bilder als WebP/AVIF ausliefern, OG-Bild für Social Media
+
+## Name, Logo, Einstellungen der App
+
+Geplant in [`branding/PLAN.md`](branding/PLAN.md), Skizzen in [`branding/konzepte.html`](branding/konzepte.html).
