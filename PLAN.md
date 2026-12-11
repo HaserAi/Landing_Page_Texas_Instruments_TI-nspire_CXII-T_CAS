@@ -57,7 +57,7 @@ Sprache: Deutsch (Schweiz/Deutschland). Englisch später als zweite Sprache.
 - Barrierefreiheit: echte Überschriften, `prefers-reduced-motion`, Kontrast AA, Tastatur-Fokus sichtbar.
 
 ## Offene Punkte / nächste Drafts
-- [x] Hosting: Repo öffentlich, GitHub Pages aus `main` → https://haserai.github.io/Landing_Page_Texas_Instruments_TI-nspire_CXII-T_CAS/ (eigene Domain: offen)
+- [ ] Hosting: Vercel (wie swiss-ki.com) unter https://cal-nspire.swiss-ki.com, DNS bei Cloudflare (CNAME `cal-nspire` → Vercel). GitHub Pages ist abgeschaltet, das Repo dient nur noch als Quellcode.
 - [ ] Kurzes Video/GIF von „Rechner steuern“ (die App kann selbst MP4 aufnehmen)
 - [ ] Echter Rechnerbildschirm statt Demo-Raster im Screenshot (Screenshot vom echten Gerät über „Bild speichern“)
 - [ ] Englische Version (`/en/`)
