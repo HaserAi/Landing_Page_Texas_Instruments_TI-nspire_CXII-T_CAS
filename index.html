@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nspire Datei-Manager – Dein Rechner. Auf dem Computer.</title>
+<meta name="description" content="Kostenlose Open-Source-App für macOS und Windows: Dateien des TI-Nspire CX II per USB verwalten und teilen, den Rechner live am Computer bedienen.">
+<meta name="theme-color" content="#121316">
+<meta property="og:title" content="Nspire Datei-Manager">
+<meta property="og:description" content="Dein Rechner. Auf dem Computer. Kostenlos und Open Source.">
+<meta property="og:image" content="assets/img/calc-hero.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&family=Geist+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+
+<!-- ============ Navigation ============ -->
+<header class="nav" id="top">
+  <a class="nav-logo" href="#top" aria-label="Nspire Datei-Manager – Start">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="2" width="18" height="28" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="10" y="5.5" width="12" height="8" fill="currentColor"/><path d="M10.5 18h3M14.5 18h3M18.5 18h3M10.5 21.5h3M14.5 21.5h3M18.5 21.5h3M10.5 25h3M14.5 25h3M18.5 25h3" stroke="currentColor" stroke-width="2"/><rect x="2" y="9" width="3" height="14" fill="#e0242f"/><rect x="27" y="9" width="3" height="14" fill="#e0242f"/></svg>
+    <span class="wordmark">NSPIRE<b>DM</b></span>
+  </a>
+  <nav class="nav-links" aria-label="Hauptnavigation">
+    <a href="#funktionen">Funktionen</a>
+    <a href="#rechner">Rechner steuern</a>
+    <a href="#download">Download</a>
+    <a href="#changelog">Änderungen</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav-right">
+    <a class="nav-gh" href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>GitHub</span><span class="stars" data-stars hidden>★ <b>–</b></span>
+    </a>
+    <a class="btn btn-primary btn-sm" href="#download">Download</a>
+    <button class="nav-burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#funktionen">Funktionen</a><a href="#rechner">Rechner steuern</a><a href="#download">Download</a><a href="#changelog">Änderungen</a><a href="#faq">FAQ</a>
+    <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</header>
+
+<!-- Scrollspy rechts (wie Artcraft) -->
+<aside class="spy" aria-hidden="true">
+  <a href="#top" data-spy="top">Start</a>
+  <a href="#funktionen" data-spy="funktionen">Funktionen</a>
+  <a href="#rechner" data-spy="rechner">Rechner</a>
+  <a href="#alles" data-spy="alles">Alles drin</a>
+  <a href="#prinzipien" data-spy="prinzipien">Prinzipien</a>
+  <a href="#download" data-spy="download">Download</a>
+  <a href="#changelog" data-spy="changelog">Änderungen</a>
+  <a href="#faq" data-spy="faq">FAQ</a>
+</aside>
+
+<main id="main">
+
+<!-- ============ Hero ============ -->
+<section class="hero" data-section="top">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span><span data-version>v1.7.0</span> · Kostenlos · Open Source</p>
+      <h1>Dein Rechner.<br><span class="accent">Auf dem Computer.</span></h1>
+      <p class="lead">Der Nspire Datei-Manager verbindet deinen TI-Nspire CX&nbsp;II per USB mit Mac oder Windows.
+        Dateien ziehen, teilen, ansehen – und den Rechner live auf dem Bildschirm bedienen.</p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" id="hero-download" href="#download" data-dl="auto">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 13.5h12" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          <span data-dl-label>Herunterladen</span>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          Quellcode ansehen
+        </a>
+      </div>
+      <p class="dl-meta" data-dl-meta>macOS · Windows · ca. 120 MB</p>
+      <p class="dl-alt"><a href="#download">Alle Downloads (andere Systeme)</a></p>
+
+      <ul class="trust">
+        <li>Open Source auf GitHub</li><li>macOS</li><li>Windows</li><li>Kein Konto</li><li>Kein Abo</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual">
+      <div class="glow" aria-hidden="true"></div>
+      <img src="assets/img/calc-hero.png" width="1100" height="1414" alt="3D-Darstellung eines Grafikrechners im Stil des TI-Nspire CX II-T CAS mit einer Parabel und einer Geraden auf dem Bildschirm">
+      <div class="chip chip-a"><span class="k">USB</span> verbunden · OS 6.3</div>
+      <div class="chip chip-b"><span class="k">LIVE</span> 1280 × 960</div>
+      <div class="chip chip-c"><span class="k">⌘↩</span> Formel senden</div>
+    </div>
+  </div>
+
+  <div class="wrap compat">
+    <span class="mono">Funktioniert mit</span>
+    <span>TI-Nspire CX II-T CAS</span><span>CX II-T</span><span>CX II CAS</span><span>CX II</span>
+  </div>
+</section>
+
+<!-- ============ 01 Funktionen ============ -->
+<section class="section" id="funktionen" data-section="funktionen">
+  <div class="wrap">
+    <p class="kicker"><span>01</span> / Funktionen</p>
+    <div class="section-head">
+      <h2>Drei Werkzeuge.<br>Ein <span class="accent">Kabel.</span></h2>
+      <p>Alles, wofür du bisher die TI-Software, einen USB-Stick und viel Geduld gebraucht hast – in einer App, die sich anfühlt wie Finder oder Explorer.</p>
+    </div>
+
+    <div class="cards3">
+      <article class="card">
+        <div class="card-top"><span class="num">01</span><span class="pill">Seit 1.0</span></div>
+        <div class="card-shot"><img src="assets/img/app-files-dark.png" alt="Dateiansicht der App mit Ordnern auf dem Computer und auf dem Rechner" loading="lazy"></div>
+        <h3>Dateien <span class="accent">verwalten</span></h3>
+        <p>Ordnerbaum mit Computer und Rechner nebeneinander. Ziehen, kopieren, umbenennen, löschen – direkt auf dem Gerät, ohne TI-Software.</p>
+        <ul class="tags"><li>.tns</li><li>Drag &amp; Drop</li><li>Suche</li></ul>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">02</span><span class="pill pill-accent">Neu in 1.7</span></div>
+        <div class="card-shot card-shot-calc"><img src="assets/img/app-control-dark.png" alt="Ansicht „Rechner steuern“: digitaler Rechner mit Tastenfeld" loading="lazy"></div>
+        <h3>Rechner <span class="accent">digital</span></h3>
+        <p>Der Bildschirm deines Rechners live am Computer, mit Tastenfeld, Maus und Tastatur. Als schwebendes Fenster, das du überall hinlegen kannst.</p>
+        <ul class="tags"><li>Live</li><li>Tastenfeld</li><li>MP4</li></ul>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="num">03</span><span class="pill pill-accent">Neu in 1.7</span></div>
+        <div class="card-shot share-mock" aria-hidden="true">
+          <div class="share-code"><span class="mono">Code</span><b>K7F · 29Q</b></div>
+          <ul class="share-files">
+            <li><i></i>Quadratische_Funktionen.tns<span>12 KB</span></li>
+            <li><i></i>Vektoren_Zusammenfassung.tns<span>8 KB</span></li>
+            <li><i></i>Data_Analysis_Vorlage.tns<span>21 KB</span></li>
+            <li class="new"><i></i>Formelsammlung.tns<span>neu</span></li>
+          </ul>
+        </div>
+        <h3>Dateien <span class="accent">teilen</span></h3>
+        <p>Ordner anlegen, Code an die Klasse schicken, fertig. Alle mit demselben Code sehen die Dateien und ziehen sie direkt auf ihren Rechner.</p>
+        <ul class="tags"><li>Code</li><li>Klasse</li><li>30 Tage</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 Rechner steuern ============ -->
+<section class="section section-alt" id="rechner" data-section="rechner">
+  <div class="wrap split">
+    <div class="split-visual">
+      <figure class="frame">
+        <figcaption><span class="mono">Rechner steuern</span><span class="mono faint">⌘T · Strg+T</span></figcaption>
+        <img src="assets/img/app-control-dark.png" alt="Digitaler Rechner in der App: Gehäuse mit Bildschirm und vollständigem Tastenfeld" loading="lazy">
+      </figure>
+    </div>
+    <div class="split-copy">
+      <p class="kicker"><span>02</span> / Rechner steuern</p>
+      <h2>Der Rechner,<br><span class="accent">in groß.</span></h2>
+      <p class="lead-sm">Für den Unterricht am Beamer, für Erklärvideos oder einfach, weil Tippen auf der Tastatur schneller geht.</p>
+      <ol class="numlist">
+        <li><span>01</span><div><h4>Live-Bildschirm</h4><p>Geglättet vergrößert, Bild kopieren oder speichern in 1280 × 960.</p></div></li>
+        <li><span>02</span><div><h4>Tastenfeld wie am Gerät</h4><p>Mit den roten ctrl-Funktionen, trig, π, Vorlagen. ctrl und shift der Computertastatur wirken mit.</p></div></li>
+        <li><span>03</span><div><h4>Formeln schreiben</h4><p><code>x=(-b+√(b^2-4ac))/(2a)</code> eintippen, mit ⌘↩ an den Rechner senden. Häufige Formeln merken.</p></div></li>
+        <li><span>04</span><div><h4>Aufnehmen</h4><p>Bildschirmvideo als MP4 – ideal für Anleitungen und Lernvideos.</p></div></li>
+        <li><span>05</span><div><h4>Maus &amp; Trackpad</h4><p>Menüpunkte anklicken, ziehen und scrollen wie mit den Pfeiltasten, Rechtsklick für das Kontextmenü.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 Alles drin ============ -->
+<section class="section" id="alles" data-section="alles">
+  <div class="wrap">
+    <p class="kicker"><span>03</span> / Alles drin</p>
+    <div class="section-head">
+      <h2>Mehr als ein<br><span class="accent">Datei-Manager.</span></h2>
+      <p>Seit Version 1.0 jede Woche ein Stück besser. Ein Auszug aus dem, was heute schon geht.</p>
+    </div>
+    <div class="grid6">
+      <article class="cell"><span class="num">01</span><h3>Dokumentansicht</h3><p>Seiten eines .tns als Vorschaubilder: Notes, Graphs, Calculator, Lists &amp; Spreadsheet, Python, TI-Basic.</p><ul class="tags"><li>1.5</li></ul></article>
+      <article class="cell"><span class="num">02</span><h3>Bearbeiten</h3><p>Notes formatieren, Python-Code und Programme ändern, Seiten einfügen und sortieren – mit ⌘Z und ⌘S.</p><ul class="tags"><li>1.6</li></ul></article>
+      <article class="cell"><span class="num">03</span><h3>Automatische Updates</h3><p>Neue Versionen werden geladen, per SHA-256 geprüft und beim Beenden installiert.</p><ul class="tags"><li>1.7</li></ul></article>
+      <article class="cell"><span class="num">04</span><h3>An- und abstecken</h3><p>Jederzeit. Der Rechner wird nur während einer Übertragung belegt, nichts bleibt hängen.</p><ul class="tags"><li>USB</li></ul></article>
+      <article class="cell"><span class="num">05</span><h3>Hell und Dunkel</h3><p>Passt sich dem System an: auf dem Mac mit Glasflächen und Menüleiste, unter Windows mit eigenem Menü.</p><ul class="tags"><li>macOS</li><li>Windows</li></ul></article>
+      <article class="cell"><span class="num">06</span><h3>Schnell</h3><p>1000 Dateien öffnen in 66 ms. .tns-Dateien werden im Hintergrund gelesen, die Oberfläche bleibt flüssig.</p><ul class="tags"><li>66 ms</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 Prinzipien ============ -->
+<section class="section section-alt" id="prinzipien" data-section="prinzipien">
+  <div class="wrap">
+    <p class="kicker"><span>04</span> / Prinzipien</p>
+    <div class="section-head">
+      <h2>Gebaut für<br>die <span class="accent">Schule.</span></h2>
+      <p>Von Schülern für Schüler. Darum gelten ein paar feste Regeln.</p>
+    </div>
+    <ol class="principles">
+      <li><span class="num">01</span><h3>Kostenlos</h3><p>Ohne Abo, ohne Testphase, ohne Werbung. Für immer.</p></li>
+      <li><span class="num">02</span><h3>Open Source</h3><p>Jede Zeile auf GitHub unter GPL-3.0. Lesen, prüfen, verbessern.</p></li>
+      <li><span class="num">03</span><h3>Deine Dateien bleiben bei dir</h3><p>Computer und Rechner sprechen direkt per USB. Nur „Geteilt“ nutzt einen Server – und nur, wenn du es willst.</p></li>
+      <li><span class="num">04</span><h3>Kein Konto</h3><p>Installieren, Rechner einstecken, loslegen.</p></li>
+      <li><span class="num">05</span><h3>Nichts geht kaputt</h3><p>Die App lässt den Rechner in Ruhe, wenn die TI-Software offen ist, und bricht sauber ab, wenn du das Kabel ziehst.</p></li>
+      <li><span class="num">06</span><h3>Gemacht für den CX II</h3><p>USB-Protokoll basiert auf libnspire, getestet mit dem TI-Nspire CX II-T CAS.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 05 Download ============ -->
+<section class="section" id="download" data-section="download">
+  <div class="wrap">
+    <p class="kicker"><span>05</span> / Download</p>
+    <div class="section-head">
+      <h2>Herunterladen.<br><span class="accent">Einstecken.</span> Loslegen.</h2>
+      <p>Aktuelle Version <b data-version>v1.7.0</b> vom <span data-release-date>11.12.2026</span>. Alle Dateien kommen direkt aus den <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
+    </div>
+
+    <div class="dl-grid">
+      <article class="dl-card" data-platform="mac-arm64">
+        <span class="badge-rec">Empfohlen für dich</span>
+        <div class="dl-os">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.59 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.21z"/></svg>
+          <div><h3>macOS</h3><p class="mono">Apple-Chip · M1–M4</p></div>
+        </div>
+        <p class="file mono" data-file>Nspire-Datei-Manager-1.7.0-mac-arm64.dmg</p>
+        <p class="size mono"><span data-size>117 MB</span> · DMG</p>
+        <a class="btn btn-primary btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.7.0/Nspire-Datei-Manager-1.7.0-mac-arm64.dmg">Für Apple-Chip laden</a>
+      </article>
+
+      <article class="dl-card" data-platform="mac-x64">
+        <span class="badge-rec">Empfohlen für dich</span>
+        <div class="dl-os">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.59 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.3-3.5zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.08 1.96-.49 2.56-1.21z"/></svg>
+          <div><h3>macOS</h3><p class="mono">Intel-Chip</p></div>
+        </div>
+        <p class="file mono" data-file>Nspire-Datei-Manager-1.7.0-mac-x64.dmg</p>
+        <p class="size mono"><span data-size>124 MB</span> · DMG</p>
+        <a class="btn btn-ghost btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.7.0/Nspire-Datei-Manager-1.7.0-mac-x64.dmg">Für Intel laden</a>
+      </article>
+
+      <article class="dl-card" data-platform="win-x64">
+        <span class="badge-rec">Empfohlen für dich</span>
+        <div class="dl-os">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.1l7.4-1v7.2H3V5.1zm8.3-1.1L21 2.6v8.7h-9.7V4zM3 12.7h7.4v7.2L3 18.9v-6.2zm8.3 0H21v8.7l-9.7-1.4v-7.3z"/></svg>
+          <div><h3>Windows</h3><p class="mono">10 / 11 · 64-Bit</p></div>
+        </div>
+        <p class="file mono" data-file>Nspire-Datei-Manager-1.7.0-win-x64.exe</p>
+        <p class="size mono"><span data-size>118 MB</span> · Installer</p>
+        <a class="btn btn-ghost btn-block" data-href href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases/download/v1.7.0/Nspire-Datei-Manager-1.7.0-win-x64.exe">Für Windows laden</a>
+      </article>
+
+      <article class="dl-card dl-card-src">
+        <div class="dl-os">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <div><h3>Quellcode</h3><p class="mono">Linux · selbst bauen</p></div>
+        </div>
+        <div class="code"><code id="clone-cmd">git clone https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS.git</code><button class="copy" data-copy="#clone-cmd" aria-label="Befehl kopieren">Kopieren</button></div>
+        <p class="size mono">Node.js 20+ · npm install · npm start</p>
+        <a class="btn btn-ghost btn-block" href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">Auf GitHub öffnen ↗</a>
+      </article>
+    </div>
+
+    <!-- Installation -->
+    <div class="install">
+      <div class="tabs" role="tablist" aria-label="Installation">
+        <button role="tab" aria-selected="true" aria-controls="inst-mac" id="tab-mac">macOS</button>
+        <button role="tab" aria-selected="false" aria-controls="inst-win" id="tab-win">Windows</button>
+      </div>
+      <div class="tabpanel" id="inst-mac" role="tabpanel" aria-labelledby="tab-mac">
+        <ol class="steps">
+          <li><span>1</span><p><b>DMG öffnen</b> und die App in den Ordner „Programme“ ziehen.</p></li>
+          <li><span>2</span><p><b>Erster Start:</b> macOS blockiert die App, weil sie nicht bei Apple registriert ist.</p></li>
+          <li><span>3</span><p><b>Systemeinstellungen → Datenschutz &amp; Sicherheit → „Dennoch öffnen“.</b> Nur einmal nötig.</p></li>
+          <li><span>4</span><p><b>Rechner per USB einstecken</b> und einschalten. Er erscheint nach einer Sekunde links unter „Rechner“.</p></li>
+        </ol>
+      </div>
+      <div class="tabpanel" id="inst-win" role="tabpanel" aria-labelledby="tab-win" hidden>
+        <ol class="steps">
+          <li><span>1</span><p><b>Installer starten</b> und Speicherort wählen.</p></li>
+          <li><span>2</span><p>Erscheint <b>„Der Computer wurde durch Windows geschützt“</b>: auf „Weitere Informationen“ klicken.</p></li>
+          <li><span>3</span><p><b>„Trotzdem ausführen“</b>. Danach gibt es eine Verknüpfung im Startmenü und auf dem Desktop.</p></li>
+          <li><span>4</span><p><b>Rechner einstecken</b> – unter Windows 10/11 ist kein zusätzlicher Treiber nötig.</p></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 Änderungen ============ -->
+<section class="section section-alt" id="changelog" data-section="changelog">
+  <div class="wrap">
+    <p class="kicker"><span>06</span> / Änderungen</p>
+    <div class="section-head">
+      <h2>Jede Woche<br><span class="accent">besser.</span></h2>
+      <p>Live aus der <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/blob/main/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG.md</a> auf GitHub.</p>
+    </div>
+    <div class="timeline" id="timeline">
+      <article class="rel"><div class="rel-head"><span class="mono ver">1.7.0</span><span class="mono faint">11. Dezember 2026</span></div>
+        <div class="rel-body"><h4>Schwebender Rechner</h4><ul><li>„Rechner steuern“ öffnet den Rechner als eigenes Fenster, das frei auf dem Bildschirm schwebt.</li></ul>
+        <h4>Geteilte Ordner mit Code</h4><ul><li>Ordner anlegen, Code teilen, Dateien gemeinsam nutzen. Dateien verschwinden nach 30 Tagen.</li></ul>
+        <h4>Automatische Updates</h4><ul><li>Neue Versionen werden beim Start und alle 4 Stunden gesucht und beim Beenden installiert.</li></ul></div></article>
+      <article class="rel"><div class="rel-head"><span class="mono ver">1.6.1</span><span class="mono faint">11. Dezember 2026</span></div>
+        <div class="rel-body"><ul><li>Rechner steuern im Gehäuse wie beim CX II-T CAS; „Formel schreiben“ als Leiste neben dem Rechner.</li></ul></div></article>
+      <article class="rel"><div class="rel-head"><span class="mono ver">1.6.0</span><span class="mono faint">9. Dezember 2026</span></div>
+        <div class="rel-body"><ul><li>Seiten einfügen, Notes, Python und TI-Basic bearbeiten, „Am Rechner öffnen“.</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 FAQ ============ -->
+<section class="section" id="faq" data-section="faq">
+  <div class="wrap faq-wrap">
+    <div>
+      <p class="kicker"><span>07</span> / FAQ</p>
+      <h2>Fragen?</h2>
+      <p class="lead-sm">Nicht dabei? Stell sie auf <a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+    </div>
+    <div class="faq">
+      <details open><summary>Kostet die App etwas?</summary><p>Nein. Die App ist kostenlos und Open Source (GPL-3.0). Es gibt keine Pro-Version, kein Abo und keine Werbung.</p></details>
+      <details><summary>Welche Rechner werden unterstützt?</summary><p>Alle Modelle der CX-II-Reihe: TI-Nspire CX II-T CAS, CX II-T, CX II CAS und CX II. Ältere Modelle (CX, CX CAS) sind nicht getestet.</p></details>
+      <details><summary>Brauche ich die TI-Nspire-Software?</summary><p>Nein. Die App spricht direkt per USB mit dem Rechner. Ist die TI-Software geöffnet, wartet die App, bis sie geschlossen ist. Doppelklick auf eine .tns-Datei öffnet sie trotzdem in der TI-Software, wenn sie installiert ist.</p></details>
+      <details><summary>Wo liegen meine Dateien?</summary><p>Auf deinem Computer (Standard: <code>Dokumente/TI-Nspire CX</code>) und auf deinem Rechner. Nur Dateien, die du in einen geteilten Ordner ziehst, werden auf einen Server hochgeladen. Sie sind für alle mit dem Code sichtbar und werden nach 30 Tagen gelöscht.</p></details>
+      <details><summary>Warum warnt macOS oder Windows beim ersten Start?</summary><p>Die App ist nicht bei Apple bzw. Microsoft kostenpflichtig signiert. Der Code ist offen auf GitHub, die Installer baut GitHub Actions automatisch aus diesem Code. Die Schritte zum Öffnen stehen oben im Download-Bereich.</p></details>
+      <details><summary>Kann ich auf dem Rechner etwas kaputt machen?</summary><p>Der Rechner hat keinen Papierkorb: Löschen auf dem Rechner ist endgültig. Sonst gilt: Kabel ziehen ist jederzeit erlaubt, eine laufende Übertragung bricht sauber ab.</p></details>
+      <details><summary>Ist das eine offizielle App von Texas Instruments?</summary><p>Nein. Der Nspire Datei-Manager ist ein unabhängiges Schülerprojekt und steht in keiner Verbindung zu Texas Instruments.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Abschluss ============ -->
+<section class="final">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap final-inner">
+    <p class="mono faint">Open Source · Kostenlos</p>
+    <h2>Mach deinen Rechner<br><span class="accent">digital.</span></h2>
+    <div class="cta-row center">
+      <a class="btn btn-primary" href="#download" data-dl="auto"><span data-dl-label>Herunterladen</span></a>
+      <a class="btn btn-ghost" href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">Auf GitHub mitbauen ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="wordmark">NSPIRE<b>DM</b></span>
+      <p>Dateien verwalten, teilen und den TI-Nspire CX II live am Computer bedienen. Kostenlos und Open Source.</p>
+    </div>
+    <div><p class="mono faint">Produkt</p><a href="#funktionen">Funktionen</a><a href="#rechner">Rechner steuern</a><a href="#download">Download</a><a href="#changelog">Änderungen</a></div>
+    <div><p class="mono faint">Hilfe</p><a href="#faq">FAQ</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS#readme" target="_blank" rel="noopener">Anleitung</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/issues" target="_blank" rel="noopener">Fehler melden</a></div>
+    <div><p class="mono faint">Code</p><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS" target="_blank" rel="noopener">GitHub</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/releases" target="_blank" rel="noopener">Releases</a><a href="https://github.com/HaserAi/Texas_Instruments_TI-nspire_CXII-T_CAS/blob/main/LICENSE" target="_blank" rel="noopener">Lizenz GPL-3.0</a></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span class="mono">© 2026 HaserAi</span>
+    <span class="disclaimer">TI-Nspire ist eine Marke von Texas Instruments. Dieses Projekt ist unabhängig und nicht mit Texas Instruments verbunden.</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

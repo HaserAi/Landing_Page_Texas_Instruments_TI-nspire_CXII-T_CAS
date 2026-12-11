@@ -1,0 +1,21 @@
+<!doctype html><html><body style="margin:0;background:#fff"><canvas id=c width=1280 height=960></canvas><script>
+const c=document.getElementById('c'),g=c.getContext('2d');g.scale(4,4);
+g.fillStyle='#fff';g.fillRect(0,0,320,240);
+// Tab-Leiste
+g.fillStyle='#e9eef5';g.fillRect(0,0,320,18);g.fillStyle='#fff';g.fillRect(4,3,60,15);
+g.font='bold 9px Helvetica';g.fillStyle='#222';g.fillText('1.1',10,13);g.font='9px Helvetica';g.fillText('Analysis',26,13);
+g.fillStyle='#555';g.fillText('RAD',280,13);
+// Gitter + Achsen
+const ox=150,oy=140,s=16;g.strokeStyle='#eef0f3';g.lineWidth=.6;
+for(let x=ox%s;x<320;x+=s){g.beginPath();g.moveTo(x,18);g.lineTo(x,240);g.stroke()}
+for(let y=18+(oy-18)%s;y<240;y+=s){g.beginPath();g.moveTo(0,y);g.lineTo(320,y);g.stroke()}
+g.strokeStyle='#444';g.lineWidth=1;g.beginPath();g.moveTo(0,oy);g.lineTo(320,oy);g.moveTo(ox,18);g.lineTo(ox,240);g.stroke();
+const plot=(f,col)=>{g.strokeStyle=col;g.lineWidth=2;g.beginPath();let st=0;for(let px=0;px<=320;px++){const x=(px-ox)/s,y=f(x),py=oy-y*s;if(py<16||py>242){st=0;continue}st?g.lineTo(px,py):g.moveTo(px,py);st=1}g.stroke()};
+plot(x=>0.5*x*x-3,'#1f6fd6');plot(x=>x+1,'#d3242c');
+g.font='italic 10px Times';g.fillStyle='#1f6fd6';g.fillText('f1(x)=0.5·x²−3',14,40);g.fillStyle='#d3242c';g.fillText('f2(x)=x+1',230,120);
+// Schnittpunkte
+for(const x of [-2,4]){const y=x+1;g.fillStyle='#111';g.beginPath();g.arc(ox+x*s,oy-y*s,2.6,0,7);g.fill()}
+g.font='9px Helvetica';g.fillStyle='#111';g.fillText('(4, 5)',ox+4*s+5,oy-5*s+2);g.fillText('(−2, −1)',ox-2*s-44,oy+1*s+3);
+// Eingabezeile
+g.fillStyle='#f4f6f9';g.fillRect(0,224,320,16);g.fillStyle='#333';g.font='9px Helvetica';g.fillText('f3(x)=',6,235);
+</script></body></html>
